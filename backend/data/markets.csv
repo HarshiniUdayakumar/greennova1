@@ -1,0 +1,501 @@
+market_id,market_name,city,latitude,longitude,daily_demand_kg,available_demand_kg,market_type,status
+MK0001,Vellore Agricultural Market 1,Vellore,12.89362,79.10867,14000,10600,APMC Market,Open
+MK0002,Karur Agricultural Market 2,Karur,10.85227,78.03123,29500,5925,APMC Market,Open
+MK0003,Tiruppur Agricultural Market 3,Tiruppur,11.06317,77.30727,20000,16750,APMC Market,Open
+MK0004,Namakkal Agricultural Market 4,Namakkal,11.2316,78.06773,5500,4825,Wholesale Market,Open
+MK0005,Theni Agricultural Market 5,Theni,10.0384,77.37858,10500,2575,Wholesale Market,Open
+MK0006,Chengalpattu Agricultural Market 6,Chengalpattu,12.77848,79.93389,24000,8100,Wholesale Market,Open
+MK0007,Chengalpattu Agricultural Market 7,Chengalpattu,12.62466,80.08511,26500,7725,Retail Distribution Hub,Open
+MK0008,Kanyakumari Agricultural Market 8,Kanyakumari,8.18271,77.43975,20000,8500,Retail Distribution Hub,Open
+MK0009,Coimbatore Agricultural Market 9,Coimbatore,11.0781,76.90665,12000,9550,Retail Distribution Hub,Open
+MK0010,Villupuram Agricultural Market 10,Villupuram,11.91285,79.46152,4500,2925,Retail Distribution Hub,Open
+MK0011,Trichy Agricultural Market 11,Trichy,10.73698,78.64402,18500,16775,Wholesale Market,Open
+MK0012,Vellore Agricultural Market 12,Vellore,12.87819,79.08437,2000,550,Farmers Market,Open
+MK0013,Trichy Agricultural Market 13,Trichy,10.85176,78.58759,17000,12550,Vegetable Market,Open
+MK0014,Karur Agricultural Market 14,Karur,11.03329,78.02422,20500,7825,Wholesale Market,Open
+MK0015,Karur Agricultural Market 15,Karur,10.99108,77.97467,17500,12125,Wholesale Market,Open
+MK0016,Trichy Agricultural Market 16,Trichy,10.78517,78.79085,23500,14275,Retail Distribution Hub,Open
+MK0017,Theni Agricultural Market 17,Theni,10.05284,77.47831,29500,22675,Vegetable Market,Open
+MK0018,Ramanathapuram Agricultural Market 18,Ramanathapuram,9.2709,78.89951,14500,9675,APMC Market,Limited
+MK0019,Thanjavur Agricultural Market 19,Thanjavur,10.76916,79.14217,4500,3175,Vegetable Market,Open
+MK0020,Thoothukudi Agricultural Market 20,Thoothukudi,8.69886,78.24383,25500,4575,Vegetable Market,Open
+MK0021,Nagapattinam Agricultural Market 21,Nagapattinam,10.76454,79.80684,4500,2925,Wholesale Market,Open
+MK0022,Tiruppur Agricultural Market 22,Tiruppur,11.06675,77.43366,10500,8075,APMC Market,Open
+MK0023,Karur Agricultural Market 23,Karur,10.85982,78.03949,11500,7975,Farmers Market,Open
+MK0024,Namakkal Agricultural Market 24,Namakkal,11.13336,78.17302,5000,2250,Vegetable Market,Open
+MK0025,Trichy Agricultural Market 25,Trichy,10.81793,78.80178,28500,9525,Vegetable Market,Open
+MK0026,Kanyakumari Agricultural Market 26,Kanyakumari,8.06079,77.48364,21500,20225,Wholesale Market,Open
+MK0027,Ramanathapuram Agricultural Market 27,Ramanathapuram,9.34253,78.73996,10000,9500,Farmers Market,Open
+MK0028,Sivaganga Agricultural Market 28,Sivaganga,9.90539,78.47251,4000,1850,Farmers Market,Open
+MK0029,Krishnagiri Agricultural Market 29,Krishnagiri,12.4142,78.13731,23500,22275,APMC Market,Open
+MK0030,Nagapattinam Agricultural Market 30,Nagapattinam,10.71098,79.7522,18000,6200,Wholesale Market,Open
+MK0031,Tirunelveli Agricultural Market 31,Tirunelveli,8.61384,77.67182,17500,17125,Farmers Market,Open
+MK0032,Thanjavur Agricultural Market 32,Thanjavur,10.87049,79.05873,27000,11300,Retail Distribution Hub,Open
+MK0033,Krishnagiri Agricultural Market 33,Krishnagiri,12.60353,78.24747,21500,15725,Retail Distribution Hub,Open
+MK0034,Coimbatore Agricultural Market 34,Coimbatore,10.96026,77.0095,9500,7425,Wholesale Market,Open
+MK0035,Chengalpattu Agricultural Market 35,Chengalpattu,12.56664,79.88981,12000,6050,Retail Distribution Hub,Open
+MK0036,Chengalpattu Agricultural Market 36,Chengalpattu,12.61675,80.05184,2000,1050,Retail Distribution Hub,Open
+MK0037,Salem Agricultural Market 37,Salem,11.57397,78.0748,9000,5850,Wholesale Market,Open
+MK0038,Coimbatore Agricultural Market 38,Coimbatore,10.90838,77.00902,26000,23150,APMC Market,Open
+MK0039,Thanjavur Agricultural Market 39,Thanjavur,10.78341,79.04271,28500,24775,APMC Market,Open
+MK0040,Karur Agricultural Market 40,Karur,10.90424,78.10927,8000,1950,Retail Distribution Hub,Open
+MK0041,Nagapattinam Agricultural Market 41,Nagapattinam,10.70829,79.76689,28500,10775,Farmers Market,Open
+MK0042,Chennai Agricultural Market 42,Chennai,13.0353,80.27791,30000,14750,Farmers Market,Open
+MK0043,Tirunelveli Agricultural Market 43,Tirunelveli,8.69504,77.65599,19000,12100,Wholesale Market,Open
+MK0044,Cuddalore Agricultural Market 44,Cuddalore,11.76534,79.75017,23500,18775,APMC Market,Open
+MK0045,Madurai Agricultural Market 45,Madurai,9.97199,78.19615,17500,10125,Vegetable Market,Open
+MK0046,Sivaganga Agricultural Market 46,Sivaganga,9.76393,78.40505,13500,3525,Farmers Market,Open
+MK0047,Villupuram Agricultural Market 47,Villupuram,11.9463,79.47707,21500,4975,APMC Market,Open
+MK0048,Namakkal Agricultural Market 48,Namakkal,11.31669,78.27736,10000,3000,Vegetable Market,Open
+MK0049,Chengalpattu Agricultural Market 49,Chengalpattu,12.72793,79.97171,10000,9500,Retail Distribution Hub,Open
+MK0050,Theni Agricultural Market 50,Theni,10.07832,77.53324,6500,2225,Farmers Market,Open
+MK0051,Krishnagiri Agricultural Market 51,Krishnagiri,12.61802,78.17184,10500,6575,Wholesale Market,Open
+MK0052,Vellore Agricultural Market 52,Vellore,12.86997,79.09021,25500,12075,Wholesale Market,Open
+MK0053,Tirunelveli Agricultural Market 53,Tirunelveli,8.82717,77.80544,2000,300,Wholesale Market,Open
+MK0054,Thanjavur Agricultural Market 54,Thanjavur,10.83216,79.20213,8500,2525,Vegetable Market,Open
+MK0055,Dindigul Agricultural Market 55,Dindigul,10.44653,77.90538,12500,4875,Retail Distribution Hub,Open
+MK0056,Erode Agricultural Market 56,Erode,11.34466,77.8137,22000,8300,Farmers Market,Open
+MK0057,Kanchipuram Agricultural Market 57,Kanchipuram,12.80418,79.78395,27000,20050,Farmers Market,Open
+MK0058,Salem Agricultural Market 58,Salem,11.75171,78.09471,6000,2150,Retail Distribution Hub,Open
+MK0059,Ramanathapuram Agricultural Market 59,Ramanathapuram,9.2483,78.93006,23000,10200,Vegetable Market,Open
+MK0060,Thoothukudi Agricultural Market 60,Thoothukudi,8.72637,78.01783,3000,1200,Retail Distribution Hub,Open
+MK0061,Theni Agricultural Market 61,Theni,10.03156,77.5449,10500,8575,Vegetable Market,Open
+MK0062,Vellore Agricultural Market 62,Vellore,12.94657,79.15677,8500,5525,Wholesale Market,Open
+MK0063,Kanchipuram Agricultural Market 63,Kanchipuram,12.7892,79.7783,5000,4000,Vegetable Market,Open
+MK0064,Erode Agricultural Market 64,Erode,11.32767,77.68695,7500,1125,Farmers Market,Open
+MK0065,Dindigul Agricultural Market 65,Dindigul,10.37405,77.99631,3500,1525,APMC Market,Open
+MK0066,Madurai Agricultural Market 66,Madurai,9.93792,78.00896,17000,15800,Vegetable Market,Open
+MK0067,Nagapattinam Agricultural Market 67,Nagapattinam,10.65967,79.82406,11000,7650,Vegetable Market,Open
+MK0068,Namakkal Agricultural Market 68,Namakkal,11.21839,78.13115,4500,3425,Wholesale Market,Open
+MK0069,Sivaganga Agricultural Market 69,Sivaganga,9.93734,78.49924,5000,4250,Wholesale Market,Open
+MK0070,Ramanathapuram Agricultural Market 70,Ramanathapuram,9.39767,78.82281,12500,2625,Farmers Market,Open
+MK0071,Vellore Agricultural Market 71,Vellore,12.81186,79.24356,8500,2025,Vegetable Market,Open
+MK0072,Kanchipuram Agricultural Market 72,Kanchipuram,12.88849,79.76426,26000,14150,APMC Market,Open
+MK0073,Madurai Agricultural Market 73,Madurai,9.91213,78.04936,15500,6825,Wholesale Market,Open
+MK0074,Dindigul Agricultural Market 74,Dindigul,10.29608,78.00274,21500,11225,Retail Distribution Hub,Open
+MK0075,Thanjavur Agricultural Market 75,Thanjavur,10.81841,79.0746,14000,7350,Wholesale Market,Open
+MK0076,Chennai Agricultural Market 76,Chennai,12.99955,80.37623,28000,16200,Wholesale Market,Open
+MK0077,Dharmapuri Agricultural Market 77,Dharmapuri,12.07557,78.06977,28500,7525,Farmers Market,Open
+MK0078,Tiruppur Agricultural Market 78,Tiruppur,11.0055,77.44349,29000,6100,APMC Market,Limited
+MK0079,Vellore Agricultural Market 79,Vellore,13.01503,79.10463,22500,8125,Farmers Market,Limited
+MK0080,Krishnagiri Agricultural Market 80,Krishnagiri,12.54035,78.20281,27000,16800,APMC Market,Open
+MK0081,Karur Agricultural Market 81,Karur,10.95313,78.05248,26500,5725,Wholesale Market,Open
+MK0082,Kanchipuram Agricultural Market 82,Kanchipuram,12.83377,79.68865,7000,1050,Retail Distribution Hub,Open
+MK0083,Theni Agricultural Market 83,Theni,9.96733,77.38885,14000,7600,Vegetable Market,Limited
+MK0084,Villupuram Agricultural Market 84,Villupuram,11.92489,79.48539,14500,12925,APMC Market,Open
+MK0085,Thanjavur Agricultural Market 85,Thanjavur,10.80131,79.0243,10000,9500,Farmers Market,Open
+MK0086,Vellore Agricultural Market 86,Vellore,12.96915,79.16796,13000,12450,APMC Market,Open
+MK0087,Tiruppur Agricultural Market 87,Tiruppur,11.05692,77.28222,30000,14000,Farmers Market,Open
+MK0088,Tirunelveli Agricultural Market 88,Tirunelveli,8.76672,77.81128,20500,12325,Farmers Market,Open
+MK0089,Thoothukudi Agricultural Market 89,Thoothukudi,8.8493,78.21506,30000,14250,APMC Market,Open
+MK0090,Tiruppur Agricultural Market 90,Tiruppur,11.14421,77.25952,17500,15625,APMC Market,Open
+MK0091,Madurai Agricultural Market 91,Madurai,9.89833,78.21878,22500,10125,APMC Market,Open
+MK0092,Erode Agricultural Market 92,Erode,11.38908,77.67143,26500,4975,Wholesale Market,Open
+MK0093,Ramanathapuram Agricultural Market 93,Ramanathapuram,9.34603,78.86421,24000,20350,Wholesale Market,Open
+MK0094,Ramanathapuram Agricultural Market 94,Ramanathapuram,9.42253,78.90255,28500,10525,Farmers Market,Open
+MK0095,Thoothukudi Agricultural Market 95,Thoothukudi,8.71579,78.14004,7500,4375,APMC Market,Open
+MK0096,Trichy Agricultural Market 96,Trichy,10.86089,78.6977,23000,13450,APMC Market,Open
+MK0097,Sivaganga Agricultural Market 97,Sivaganga,9.88521,78.43294,6000,4650,Farmers Market,Open
+MK0098,Trichy Agricultural Market 98,Trichy,10.88467,78.76932,3000,950,Retail Distribution Hub,Open
+MK0099,Ramanathapuram Agricultural Market 99,Ramanathapuram,9.26479,78.84395,19000,13850,Farmers Market,Open
+MK0100,Salem Agricultural Market 100,Salem,11.77534,78.23302,12000,10800,Retail Distribution Hub,Open
+MK0101,Theni Agricultural Market 101,Theni,9.96091,77.38525,28500,14275,APMC Market,Open
+MK0102,Salem Agricultural Market 102,Salem,11.59266,78.08631,12500,9875,Farmers Market,Open
+MK0103,Vellore Agricultural Market 103,Vellore,12.96351,79.08591,4000,2600,APMC Market,Open
+MK0104,Kanyakumari Agricultural Market 104,Kanyakumari,8.02888,77.48566,23500,20525,Wholesale Market,Open
+MK0105,Namakkal Agricultural Market 105,Namakkal,11.26494,78.22061,28000,20700,Wholesale Market,Limited
+MK0106,Chennai Agricultural Market 106,Chennai,13.01646,80.26842,24000,16100,APMC Market,Open
+MK0107,Cuddalore Agricultural Market 107,Cuddalore,11.79455,79.84489,6000,5650,Farmers Market,Open
+MK0108,Thanjavur Agricultural Market 108,Thanjavur,10.71293,79.25527,21000,10150,Vegetable Market,Open
+MK0109,Hosur Agricultural Market 109,Hosur,12.80408,77.93125,7500,1125,Farmers Market,Open
+MK0110,Erode Agricultural Market 110,Erode,11.2978,77.74408,16000,6400,APMC Market,Open
+MK0111,Nagapattinam Agricultural Market 111,Nagapattinam,10.84625,79.96399,30000,11500,Retail Distribution Hub,Open
+MK0112,Chengalpattu Agricultural Market 112,Chengalpattu,12.61372,80.08151,5500,3325,Farmers Market,Open
+MK0113,Thanjavur Agricultural Market 113,Thanjavur,10.7412,79.24182,23500,15525,Retail Distribution Hub,Open
+MK0114,Kanchipuram Agricultural Market 114,Kanchipuram,12.93052,79.71212,7500,5625,APMC Market,Open
+MK0115,Vellore Agricultural Market 115,Vellore,12.90043,79.0535,19500,8925,Wholesale Market,Open
+MK0116,Salem Agricultural Market 116,Salem,11.77735,78.03423,21500,8475,Farmers Market,Open
+MK0117,Villupuram Agricultural Market 117,Villupuram,11.89709,79.48128,19500,5425,Vegetable Market,Open
+MK0118,Kanchipuram Agricultural Market 118,Kanchipuram,12.9124,79.78294,7000,1550,Farmers Market,Open
+MK0119,Namakkal Agricultural Market 119,Namakkal,11.30524,78.10722,13500,11275,Farmers Market,Open
+MK0120,Cuddalore Agricultural Market 120,Cuddalore,11.81312,79.88691,4000,600,Wholesale Market,Open
+MK0121,Theni Agricultural Market 121,Theni,10.08118,77.57072,16000,4150,Vegetable Market,Open
+MK0122,Hosur Agricultural Market 122,Hosur,12.66753,77.79083,18500,14025,Wholesale Market,Open
+MK0123,Theni Agricultural Market 123,Theni,10.12165,77.46828,15000,3250,Vegetable Market,Open
+MK0124,Chennai Agricultural Market 124,Chennai,13.09208,80.20757,15000,13500,Wholesale Market,Open
+MK0125,Kanchipuram Agricultural Market 125,Kanchipuram,12.77692,79.63514,25000,21000,Wholesale Market,Open
+MK0126,Thoothukudi Agricultural Market 126,Thoothukudi,8.6635,78.08362,18000,14950,APMC Market,Open
+MK0127,Madurai Agricultural Market 127,Madurai,10.01085,78.035,8500,4525,Retail Distribution Hub,Open
+MK0128,Vellore Agricultural Market 128,Vellore,12.9463,79.19688,6000,4650,Farmers Market,Open
+MK0129,Theni Agricultural Market 129,Theni,9.99625,77.55287,25000,15000,Farmers Market,Open
+MK0130,Cuddalore Agricultural Market 130,Cuddalore,11.82694,79.77739,13500,7775,Retail Distribution Hub,Open
+MK0131,Salem Agricultural Market 131,Salem,11.70165,78.06178,19000,12850,Wholesale Market,Open
+MK0132,Sivaganga Agricultural Market 132,Sivaganga,9.77498,78.59658,10500,9575,Vegetable Market,Limited
+MK0133,Kanyakumari Agricultural Market 133,Kanyakumari,8.18488,77.48947,16500,10725,Farmers Market,Open
+MK0134,Tiruppur Agricultural Market 134,Tiruppur,11.09165,77.4324,26500,12475,APMC Market,Open
+MK0135,Tirunelveli Agricultural Market 135,Tirunelveli,8.66327,77.72668,13500,7525,APMC Market,Open
+MK0136,Ramanathapuram Agricultural Market 136,Ramanathapuram,9.40507,78.75297,10000,1750,Wholesale Market,Open
+MK0137,Sivaganga Agricultural Market 137,Sivaganga,9.87408,78.57439,26500,13225,APMC Market,Open
+MK0138,Madurai Agricultural Market 138,Madurai,9.92192,78.06847,8000,5700,Vegetable Market,Open
+MK0139,Kanyakumari Agricultural Market 139,Kanyakumari,7.99744,77.56852,12000,1800,Vegetable Market,Open
+MK0140,Cuddalore Agricultural Market 140,Cuddalore,11.85974,79.80865,15000,7500,Wholesale Market,Open
+MK0141,Thanjavur Agricultural Market 141,Thanjavur,10.70641,79.10351,10000,6250,APMC Market,Open
+MK0142,Thanjavur Agricultural Market 142,Thanjavur,10.7973,79.0694,5500,4075,APMC Market,Open
+MK0143,Dharmapuri Agricultural Market 143,Dharmapuri,12.14139,78.27615,19000,10600,APMC Market,Open
+MK0144,Kanyakumari Agricultural Market 144,Kanyakumari,8.19014,77.63246,28500,21525,Retail Distribution Hub,Open
+MK0145,Krishnagiri Agricultural Market 145,Krishnagiri,12.64021,78.24454,22000,17300,Retail Distribution Hub,Open
+MK0146,Namakkal Agricultural Market 146,Namakkal,11.26243,78.23299,11000,9400,APMC Market,Open
+MK0147,Vellore Agricultural Market 147,Vellore,12.85916,79.16819,25500,7825,Vegetable Market,Open
+MK0148,Dindigul Agricultural Market 148,Dindigul,10.46809,78.00476,3500,1525,Vegetable Market,Open
+MK0149,Tirunelveli Agricultural Market 149,Tirunelveli,8.83023,77.84627,26000,19400,Vegetable Market,Open
+MK0150,Madurai Agricultural Market 150,Madurai,9.97207,78.1129,20000,18000,Farmers Market,Open
+MK0151,Namakkal Agricultural Market 151,Namakkal,11.29124,78.18417,13000,12700,Farmers Market,Open
+MK0152,Dharmapuri Agricultural Market 152,Dharmapuri,12.21318,78.0663,15000,11750,Retail Distribution Hub,Open
+MK0153,Tiruppur Agricultural Market 153,Tiruppur,11.06176,77.4093,2500,2375,Farmers Market,Open
+MK0154,Namakkal Agricultural Market 154,Namakkal,11.25868,78.24527,16500,6225,Vegetable Market,Open
+MK0155,Vellore Agricultural Market 155,Vellore,12.82622,79.18294,11500,4975,Vegetable Market,Open
+MK0156,Nagapattinam Agricultural Market 156,Nagapattinam,10.83006,79.7559,3000,950,APMC Market,Open
+MK0157,Cuddalore Agricultural Market 157,Cuddalore,11.71637,79.74538,20500,17325,Vegetable Market,Open
+MK0158,Kanchipuram Agricultural Market 158,Kanchipuram,12.75539,79.74712,16500,13475,Vegetable Market,Open
+MK0159,Cuddalore Agricultural Market 159,Cuddalore,11.7496,79.77209,6000,1400,APMC Market,Open
+MK0160,Madurai Agricultural Market 160,Madurai,9.99365,78.22647,6000,3650,Retail Distribution Hub,Open
+MK0161,Ramanathapuram Agricultural Market 161,Ramanathapuram,9.4838,78.79625,25500,10075,APMC Market,Open
+MK0162,Karur Agricultural Market 162,Karur,10.92706,78.15599,16000,6900,Vegetable Market,Open
+MK0163,Sivaganga Agricultural Market 163,Sivaganga,9.7433,78.44466,2500,375,Retail Distribution Hub,Open
+MK0164,Nagapattinam Agricultural Market 164,Nagapattinam,10.7811,79.89895,25500,23075,Wholesale Market,Open
+MK0165,Kanyakumari Agricultural Market 165,Kanyakumari,8.01137,77.56112,4000,3350,Farmers Market,Open
+MK0166,Chengalpattu Agricultural Market 166,Chengalpattu,12.74707,79.92027,9500,2925,Vegetable Market,Open
+MK0167,Trichy Agricultural Market 167,Trichy,10.76989,78.73934,17000,11050,APMC Market,Open
+MK0168,Coimbatore Agricultural Market 168,Coimbatore,10.94113,77.01188,14000,8850,Farmers Market,Open
+MK0169,Chengalpattu Agricultural Market 169,Chengalpattu,12.75908,80.03314,12500,3125,Farmers Market,Open
+MK0170,Chennai Agricultural Market 170,Chennai,13.02252,80.23022,30000,8500,APMC Market,Open
+MK0171,Cuddalore Agricultural Market 171,Cuddalore,11.62845,79.70823,28000,13200,APMC Market,Open
+MK0172,Villupuram Agricultural Market 172,Villupuram,11.85052,79.50086,7500,5125,Vegetable Market,Open
+MK0173,Salem Agricultural Market 173,Salem,11.66205,78.08254,8500,5775,Farmers Market,Open
+MK0174,Dindigul Agricultural Market 174,Dindigul,10.29386,77.86324,2500,625,Vegetable Market,Open
+MK0175,Tiruppur Agricultural Market 175,Tiruppur,11.11049,77.3086,15500,10575,APMC Market,Open
+MK0176,Dindigul Agricultural Market 176,Dindigul,10.37074,77.94433,17000,9550,APMC Market,Open
+MK0177,Thanjavur Agricultural Market 177,Thanjavur,10.67785,79.02911,5500,5075,Vegetable Market,Open
+MK0178,Thoothukudi Agricultural Market 178,Thoothukudi,8.82537,78.04604,16500,9225,Vegetable Market,Open
+MK0179,Nagapattinam Agricultural Market 179,Nagapattinam,10.67014,79.94836,5500,3575,Wholesale Market,Open
+MK0180,Chengalpattu Agricultural Market 180,Chengalpattu,12.59136,80.06374,16000,5150,Vegetable Market,Open
+MK0181,Hosur Agricultural Market 181,Hosur,12.73327,77.78449,25000,16500,APMC Market,Open
+MK0182,Karur Agricultural Market 182,Karur,10.88181,77.98815,15500,9825,Vegetable Market,Open
+MK0183,Namakkal Agricultural Market 183,Namakkal,11.21824,78.21576,4000,2350,Farmers Market,Open
+MK0184,Sivaganga Agricultural Market 184,Sivaganga,9.75985,78.51365,21000,18650,APMC Market,Open
+MK0185,Hosur Agricultural Market 185,Hosur,12.72733,77.93433,17000,6300,Vegetable Market,Open
+MK0186,Thanjavur Agricultural Market 186,Thanjavur,10.78111,79.0283,7000,4800,Farmers Market,Open
+MK0187,Hosur Agricultural Market 187,Hosur,12.64445,77.70738,25000,12250,Vegetable Market,Open
+MK0188,Theni Agricultural Market 188,Theni,9.93887,77.44276,3500,1525,Retail Distribution Hub,Open
+MK0189,Sivaganga Agricultural Market 189,Sivaganga,9.85398,78.37821,6000,900,Wholesale Market,Open
+MK0190,Theni Agricultural Market 190,Theni,10.11954,77.36772,6500,3725,Wholesale Market,Open
+MK0191,Tiruppur Agricultural Market 191,Tiruppur,11.21432,77.25186,9500,1675,Wholesale Market,Open
+MK0192,Dindigul Agricultural Market 192,Dindigul,10.27723,78.09316,11000,3650,Farmers Market,Limited
+MK0193,Vellore Agricultural Market 193,Vellore,12.9691,79.08769,27500,26375,Farmers Market,Open
+MK0194,Vellore Agricultural Market 194,Vellore,12.8925,79.2359,5000,1000,Vegetable Market,Open
+MK0195,Villupuram Agricultural Market 195,Villupuram,11.88591,79.37495,9000,5100,Wholesale Market,Open
+MK0196,Hosur Agricultural Market 196,Hosur,12.71024,77.89573,16500,13225,Vegetable Market,Open
+MK0197,Hosur Agricultural Market 197,Hosur,12.77864,77.77007,5000,4500,Wholesale Market,Open
+MK0198,Chengalpattu Agricultural Market 198,Chengalpattu,12.76156,80.07753,17000,10300,Wholesale Market,Limited
+MK0199,Ramanathapuram Agricultural Market 199,Ramanathapuram,9.40343,78.75511,13500,7525,APMC Market,Open
+MK0200,Dharmapuri Agricultural Market 200,Dharmapuri,12.09886,78.22086,21000,11400,Farmers Market,Open
+MK0201,Villupuram Agricultural Market 201,Villupuram,11.85162,79.50346,21000,14150,Wholesale Market,Open
+MK0202,Villupuram Agricultural Market 202,Villupuram,11.99663,79.58588,16000,9900,Retail Distribution Hub,Open
+MK0203,Salem Agricultural Market 203,Salem,11.58488,78.10679,3500,2025,Vegetable Market,Open
+MK0204,Thanjavur Agricultural Market 204,Thanjavur,10.83077,79.04728,16500,3975,Wholesale Market,Open
+MK0205,Dharmapuri Agricultural Market 205,Dharmapuri,12.1995,78.03999,16000,6150,Farmers Market,Open
+MK0206,Tiruppur Agricultural Market 206,Tiruppur,11.00991,77.22308,11500,4475,Wholesale Market,Open
+MK0207,Karur Agricultural Market 207,Karur,11.02028,78.18742,8500,2775,Farmers Market,Open
+MK0208,Sivaganga Agricultural Market 208,Sivaganga,9.73201,78.5164,14000,9600,Vegetable Market,Open
+MK0209,Trichy Agricultural Market 209,Trichy,10.80058,78.66099,19000,18100,APMC Market,Open
+MK0210,Tirunelveli Agricultural Market 210,Tirunelveli,8.73817,77.82692,28500,26525,Wholesale Market,Open
+MK0211,Nagapattinam Agricultural Market 211,Nagapattinam,10.81562,79.77928,11000,4400,Retail Distribution Hub,Open
+MK0212,Nagapattinam Agricultural Market 212,Nagapattinam,10.82447,79.9523,21000,19400,APMC Market,Open
+MK0213,Vellore Agricultural Market 213,Vellore,12.90028,79.2463,11000,2400,Wholesale Market,Open
+MK0214,Karur Agricultural Market 214,Karur,11.02769,77.98665,16500,12975,APMC Market,Open
+MK0215,Coimbatore Agricultural Market 215,Coimbatore,10.93102,76.91346,13000,11450,Vegetable Market,Open
+MK0216,Namakkal Agricultural Market 216,Namakkal,11.24081,78.24287,13500,4275,Vegetable Market,Open
+MK0217,Trichy Agricultural Market 217,Trichy,10.72107,78.74004,24500,14175,Vegetable Market,Open
+MK0218,Karur Agricultural Market 218,Karur,10.95383,78.18668,23000,11200,Wholesale Market,Open
+MK0219,Dharmapuri Agricultural Market 219,Dharmapuri,12.04508,78.25759,21500,10725,Wholesale Market,Open
+MK0220,Hosur Agricultural Market 220,Hosur,12.77409,77.81599,14500,6175,APMC Market,Open
+MK0221,Erode Agricultural Market 221,Erode,11.39906,77.68848,21000,12150,Retail Distribution Hub,Open
+MK0222,Thanjavur Agricultural Market 222,Thanjavur,10.88205,79.15578,22000,5300,Farmers Market,Open
+MK0223,Dharmapuri Agricultural Market 223,Dharmapuri,12.03424,78.24993,26000,20400,Retail Distribution Hub,Open
+MK0224,Sivaganga Agricultural Market 224,Sivaganga,9.89829,78.48475,10000,9000,Retail Distribution Hub,Open
+MK0225,Sivaganga Agricultural Market 225,Sivaganga,9.8147,78.56779,13000,12200,APMC Market,Open
+MK0226,Nagapattinam Agricultural Market 226,Nagapattinam,10.83742,79.94831,8500,7525,Wholesale Market,Open
+MK0227,Erode Agricultural Market 227,Erode,11.42689,77.75786,13000,2950,Wholesale Market,Open
+MK0228,Dharmapuri Agricultural Market 228,Dharmapuri,12.22925,78.1783,22000,19550,Retail Distribution Hub,Open
+MK0229,Ramanathapuram Agricultural Market 229,Ramanathapuram,9.32314,78.80704,5500,1575,APMC Market,Open
+MK0230,Tirunelveli Agricultural Market 230,Tirunelveli,8.62638,77.78868,6500,3725,Vegetable Market,Open
+MK0231,Coimbatore Agricultural Market 231,Coimbatore,11.06036,77.06236,6500,4225,Vegetable Market,Open
+MK0232,Chengalpattu Agricultural Market 232,Chengalpattu,12.63376,80.00759,11500,3475,Wholesale Market,Limited
+MK0233,Thanjavur Agricultural Market 233,Thanjavur,10.68006,79.06395,20500,9825,Farmers Market,Open
+MK0234,Tirunelveli Agricultural Market 234,Tirunelveli,8.63623,77.8098,18000,5950,APMC Market,Open
+MK0235,Cuddalore Agricultural Market 235,Cuddalore,11.76806,79.79862,13500,9275,APMC Market,Open
+MK0236,Trichy Agricultural Market 236,Trichy,10.72171,78.67068,5500,1825,Wholesale Market,Open
+MK0237,Hosur Agricultural Market 237,Hosur,12.77333,77.77852,13000,7950,Retail Distribution Hub,Open
+MK0238,Trichy Agricultural Market 238,Trichy,10.79295,78.79418,12500,12125,Retail Distribution Hub,Open
+MK0239,Karur Agricultural Market 239,Karur,10.95669,78.03775,21500,9975,APMC Market,Open
+MK0240,Krishnagiri Agricultural Market 240,Krishnagiri,12.61233,78.26005,27000,8050,Vegetable Market,Open
+MK0241,Trichy Agricultural Market 241,Trichy,10.88539,78.61213,18000,3200,Wholesale Market,Open
+MK0242,Sivaganga Agricultural Market 242,Sivaganga,9.7498,78.52384,9500,3175,Wholesale Market,Open
+MK0243,Ramanathapuram Agricultural Market 243,Ramanathapuram,9.40702,78.86955,6000,2650,Wholesale Market,Open
+MK0244,Dindigul Agricultural Market 244,Dindigul,10.32018,78.0521,24000,13350,APMC Market,Open
+MK0245,Madurai Agricultural Market 245,Madurai,9.85017,78.1546,12500,5125,APMC Market,Open
+MK0246,Villupuram Agricultural Market 246,Villupuram,11.89694,79.48664,10500,6325,APMC Market,Open
+MK0247,Kanyakumari Agricultural Market 247,Kanyakumari,8.06452,77.60333,20500,11075,Retail Distribution Hub,Open
+MK0248,Tirunelveli Agricultural Market 248,Tirunelveli,8.80468,77.70749,5000,4750,Retail Distribution Hub,Limited
+MK0249,Madurai Agricultural Market 249,Madurai,9.99017,78.09941,13500,2525,APMC Market,Open
+MK0250,Kanchipuram Agricultural Market 250,Kanchipuram,12.81561,79.7619,22500,21875,Vegetable Market,Open
+MK0251,Cuddalore Agricultural Market 251,Cuddalore,11.66953,79.84174,22500,21875,Wholesale Market,Open
+MK0252,Dharmapuri Agricultural Market 252,Dharmapuri,12.01787,78.09431,13000,11200,Retail Distribution Hub,Open
+MK0253,Coimbatore Agricultural Market 253,Coimbatore,10.91799,76.87382,24500,4675,Retail Distribution Hub,Open
+MK0254,Vellore Agricultural Market 254,Vellore,12.92076,79.02817,11500,10475,Wholesale Market,Open
+MK0255,Chengalpattu Agricultural Market 255,Chengalpattu,12.60063,80.01857,28500,16775,APMC Market,Open
+MK0256,Krishnagiri Agricultural Market 256,Krishnagiri,12.6218,78.13844,24000,4350,Wholesale Market,Open
+MK0257,Villupuram Agricultural Market 257,Villupuram,11.96942,79.46788,22500,11875,Farmers Market,Open
+MK0258,Chengalpattu Agricultural Market 258,Chengalpattu,12.65399,80.00313,13000,7700,APMC Market,Open
+MK0259,Coimbatore Agricultural Market 259,Coimbatore,10.97325,77.02784,7500,3625,Retail Distribution Hub,Open
+MK0260,Salem Agricultural Market 260,Salem,11.57935,78.11212,24000,15100,Farmers Market,Open
+MK0261,Thanjavur Agricultural Market 261,Thanjavur,10.88358,79.19313,29000,20100,Vegetable Market,Open
+MK0262,Vellore Agricultural Market 262,Vellore,13.01161,79.2012,3000,2450,Retail Distribution Hub,Open
+MK0263,Hosur Agricultural Market 263,Hosur,12.64235,77.91594,4500,1175,Wholesale Market,Limited
+MK0264,Hosur Agricultural Market 264,Hosur,12.75645,77.85916,5500,3575,Retail Distribution Hub,Open
+MK0265,Sivaganga Agricultural Market 265,Sivaganga,9.77041,78.45959,24000,6850,Vegetable Market,Open
+MK0266,Erode Agricultural Market 266,Erode,11.23023,77.61943,30000,13500,Vegetable Market,Open
+MK0267,Coimbatore Agricultural Market 267,Coimbatore,11.1289,76.93694,4500,4175,Vegetable Market,Open
+MK0268,Karur Agricultural Market 268,Karur,10.90636,78.15279,9500,6675,Vegetable Market,Open
+MK0269,Chengalpattu Agricultural Market 269,Chengalpattu,12.6383,80.06441,20000,7000,Vegetable Market,Open
+MK0270,Coimbatore Agricultural Market 270,Coimbatore,10.97336,76.94764,23500,13775,APMC Market,Open
+MK0271,Sivaganga Agricultural Market 271,Sivaganga,9.80891,78.48855,8500,3025,Farmers Market,Open
+MK0272,Trichy Agricultural Market 272,Trichy,10.75389,78.66144,22500,4375,APMC Market,Open
+MK0273,Ramanathapuram Agricultural Market 273,Ramanathapuram,9.41197,78.75075,25500,10825,APMC Market,Open
+MK0274,Coimbatore Agricultural Market 274,Coimbatore,10.91721,76.8418,10000,3750,Farmers Market,Open
+MK0275,Cuddalore Agricultural Market 275,Cuddalore,11.85042,79.77291,23000,11700,Retail Distribution Hub,Open
+MK0276,Krishnagiri Agricultural Market 276,Krishnagiri,12.47038,78.21,29000,25100,APMC Market,Open
+MK0277,Coimbatore Agricultural Market 277,Coimbatore,10.95235,77.00695,21000,18400,Wholesale Market,Open
+MK0278,Dharmapuri Agricultural Market 278,Dharmapuri,12.1038,78.06908,22000,7050,Retail Distribution Hub,Open
+MK0279,Tiruppur Agricultural Market 279,Tiruppur,11.00118,77.25539,6000,5150,Farmers Market,Open
+MK0280,Kanchipuram Agricultural Market 280,Kanchipuram,12.7836,79.7358,29000,25350,Vegetable Market,Open
+MK0281,Thanjavur Agricultural Market 281,Thanjavur,10.84173,79.07852,3000,2200,Farmers Market,Open
+MK0282,Erode Agricultural Market 282,Erode,11.36207,77.73741,10500,9575,Farmers Market,Open
+MK0283,Karur Agricultural Market 283,Karur,11.04119,77.97327,21500,13225,Farmers Market,Open
+MK0284,Trichy Agricultural Market 284,Trichy,10.86377,78.7387,3500,1525,Retail Distribution Hub,Limited
+MK0285,Cuddalore Agricultural Market 285,Cuddalore,11.76449,79.77427,24000,23350,Vegetable Market,Open
+MK0286,Dindigul Agricultural Market 286,Dindigul,10.25297,77.86038,13000,8950,Vegetable Market,Open
+MK0287,Dharmapuri Agricultural Market 287,Dharmapuri,12.02709,78.19306,17000,13050,APMC Market,Open
+MK0288,Chennai Agricultural Market 288,Chennai,13.16191,80.30274,5500,1325,APMC Market,Open
+MK0289,Nagapattinam Agricultural Market 289,Nagapattinam,10.68922,79.77381,16000,5900,Retail Distribution Hub,Open
+MK0290,Tirunelveli Agricultural Market 290,Tirunelveli,8.70691,77.71828,22000,10550,Wholesale Market,Open
+MK0291,Trichy Agricultural Market 291,Trichy,10.80387,78.74025,17000,3550,Wholesale Market,Open
+MK0292,Krishnagiri Agricultural Market 292,Krishnagiri,12.59413,78.10713,16000,2650,Retail Distribution Hub,Open
+MK0293,Cuddalore Agricultural Market 293,Cuddalore,11.76408,79.84833,11000,7150,Wholesale Market,Open
+MK0294,Madurai Agricultural Market 294,Madurai,9.82442,78.19228,3000,2450,Wholesale Market,Open
+MK0295,Villupuram Agricultural Market 295,Villupuram,11.85455,79.45107,6000,1900,Farmers Market,Open
+MK0296,Kanyakumari Agricultural Market 296,Kanyakumari,8.14201,77.58303,26000,5900,Retail Distribution Hub,Open
+MK0297,Hosur Agricultural Market 297,Hosur,12.72227,77.88676,13000,7700,Farmers Market,Open
+MK0298,Karur Agricultural Market 298,Karur,10.90215,78.02527,21500,6975,Wholesale Market,Open
+MK0299,Chennai Agricultural Market 299,Chennai,13.19309,80.24845,21000,15400,APMC Market,Open
+MK0300,Villupuram Agricultural Market 300,Villupuram,11.9904,79.39575,2000,300,Farmers Market,Open
+MK0301,Madurai Agricultural Market 301,Madurai,9.82837,78.08624,17500,11375,Retail Distribution Hub,Open
+MK0302,Tiruppur Agricultural Market 302,Tiruppur,11.22097,77.23395,25500,20575,APMC Market,Open
+MK0303,Kanchipuram Agricultural Market 303,Kanchipuram,12.89423,79.65749,19000,6100,Retail Distribution Hub,Open
+MK0304,Chennai Agricultural Market 304,Chennai,13.04391,80.18102,19500,10675,Vegetable Market,Open
+MK0305,Theni Agricultural Market 305,Theni,9.94221,77.50735,14000,7850,Vegetable Market,Open
+MK0306,Sivaganga Agricultural Market 306,Sivaganga,9.72491,78.5236,16000,3400,Farmers Market,Open
+MK0307,Nagapattinam Agricultural Market 307,Nagapattinam,10.87505,79.89289,29000,7850,Farmers Market,Open
+MK0308,Sivaganga Agricultural Market 308,Sivaganga,9.87877,78.59118,4000,3850,Vegetable Market,Open
+MK0309,Thoothukudi Agricultural Market 309,Thoothukudi,8.83495,78.20993,19000,4600,Vegetable Market,Open
+MK0310,Nagapattinam Agricultural Market 310,Nagapattinam,10.7092,79.78167,16500,9475,Retail Distribution Hub,Open
+MK0311,Sivaganga Agricultural Market 311,Sivaganga,9.79628,78.54256,19000,10350,Farmers Market,Limited
+MK0312,Kanyakumari Agricultural Market 312,Kanyakumari,8.00349,77.5385,8000,4200,Wholesale Market,Open
+MK0313,Cuddalore Agricultural Market 313,Cuddalore,11.8218,79.81475,26000,10900,APMC Market,Open
+MK0314,Thanjavur Agricultural Market 314,Thanjavur,10.70785,79.02453,25500,17325,Retail Distribution Hub,Open
+MK0315,Dindigul Agricultural Market 315,Dindigul,10.2687,77.86384,17500,15125,Wholesale Market,Open
+MK0316,Ramanathapuram Agricultural Market 316,Ramanathapuram,9.26488,78.90568,22500,7875,Farmers Market,Open
+MK0317,Trichy Agricultural Market 317,Trichy,10.79017,78.81161,9000,4350,Vegetable Market,Open
+MK0318,Karur Agricultural Market 318,Karur,10.84835,78.14299,12000,9800,Retail Distribution Hub,Open
+MK0319,Chengalpattu Agricultural Market 319,Chengalpattu,12.62356,80.04713,10500,1575,Vegetable Market,Open
+MK0320,Madurai Agricultural Market 320,Madurai,9.87395,78.17793,11000,5900,Vegetable Market,Open
+MK0321,Ramanathapuram Agricultural Market 321,Ramanathapuram,9.41021,78.90958,7000,1050,APMC Market,Open
+MK0322,Sivaganga Agricultural Market 322,Sivaganga,9.94124,78.41875,3500,1025,Farmers Market,Open
+MK0323,Salem Agricultural Market 323,Salem,11.74759,78.03749,15000,11250,Wholesale Market,Open
+MK0324,Chengalpattu Agricultural Market 324,Chengalpattu,12.70219,80.02511,16000,7650,Retail Distribution Hub,Open
+MK0325,Tirunelveli Agricultural Market 325,Tirunelveli,8.81347,77.75245,18000,10200,APMC Market,Limited
+MK0326,Salem Agricultural Market 326,Salem,11.55951,78.25709,28000,6700,Farmers Market,Open
+MK0327,Chennai Agricultural Market 327,Chennai,13.1656,80.17251,21000,10400,Farmers Market,Open
+MK0328,Coimbatore Agricultural Market 328,Coimbatore,11.0092,76.89146,11500,1975,APMC Market,Open
+MK0329,Coimbatore Agricultural Market 329,Coimbatore,11.09584,76.88749,30000,7250,Retail Distribution Hub,Open
+MK0330,Tiruppur Agricultural Market 330,Tiruppur,11.16728,77.44769,30000,11500,Vegetable Market,Open
+MK0331,Nagapattinam Agricultural Market 331,Nagapattinam,10.75606,79.78357,27500,19125,Retail Distribution Hub,Open
+MK0332,Trichy Agricultural Market 332,Trichy,10.86553,78.68559,17000,10550,Vegetable Market,Open
+MK0333,Theni Agricultural Market 333,Theni,10.02155,77.43477,2500,1375,Wholesale Market,Open
+MK0334,Dindigul Agricultural Market 334,Dindigul,10.46285,78.02665,12000,2300,APMC Market,Open
+MK0335,Namakkal Agricultural Market 335,Namakkal,11.17407,78.0939,25000,13750,Vegetable Market,Open
+MK0336,Thanjavur Agricultural Market 336,Thanjavur,10.85046,79.05122,20000,14250,Farmers Market,Open
+MK0337,Hosur Agricultural Market 337,Hosur,12.7438,77.79834,21500,7475,Farmers Market,Open
+MK0338,Karur Agricultural Market 338,Karur,10.84468,78.01549,21000,15650,Retail Distribution Hub,Open
+MK0339,Vellore Agricultural Market 339,Vellore,12.82999,79.09268,29500,9425,Farmers Market,Open
+MK0340,Villupuram Agricultural Market 340,Villupuram,12.01223,79.47763,3000,2450,APMC Market,Open
+MK0341,Vellore Agricultural Market 341,Vellore,12.93637,79.0502,28000,14700,Retail Distribution Hub,Open
+MK0342,Sivaganga Agricultural Market 342,Sivaganga,9.77461,78.59714,5000,4250,Farmers Market,Open
+MK0343,Coimbatore Agricultural Market 343,Coimbatore,11.07086,77.03445,22000,4800,APMC Market,Open
+MK0344,Thanjavur Agricultural Market 344,Thanjavur,10.67641,79.07428,29000,23350,Wholesale Market,Open
+MK0345,Namakkal Agricultural Market 345,Namakkal,11.16791,78.13001,9000,2350,Vegetable Market,Open
+MK0346,Hosur Agricultural Market 346,Hosur,12.82158,77.81281,13500,11775,Vegetable Market,Open
+MK0347,Dindigul Agricultural Market 347,Dindigul,10.47881,78.05538,3500,1525,Retail Distribution Hub,Open
+MK0348,Vellore Agricultural Market 348,Vellore,13.00337,79.0667,9000,4350,Wholesale Market,Open
+MK0349,Ramanathapuram Agricultural Market 349,Ramanathapuram,9.48177,78.83071,14500,6425,Wholesale Market,Open
+MK0350,Chennai Agricultural Market 350,Chennai,13.03486,80.21016,18500,17275,Vegetable Market,Open
+MK0351,Kanyakumari Agricultural Market 351,Kanyakumari,8.11654,77.63356,12000,3300,Retail Distribution Hub,Open
+MK0352,Trichy Agricultural Market 352,Trichy,10.7414,78.60157,2500,1125,Farmers Market,Open
+MK0353,Chennai Agricultural Market 353,Chennai,12.96919,80.21502,16500,12975,Farmers Market,Open
+MK0354,Hosur Agricultural Market 354,Hosur,12.67531,77.83618,28500,21525,Vegetable Market,Open
+MK0355,Thanjavur Agricultural Market 355,Thanjavur,10.84356,79.20419,15500,6075,Vegetable Market,Open
+MK0356,Erode Agricultural Market 356,Erode,11.38032,77.60071,15000,13000,Wholesale Market,Open
+MK0357,Cuddalore Agricultural Market 357,Cuddalore,11.81983,79.82929,9500,1675,Retail Distribution Hub,Open
+MK0358,Villupuram Agricultural Market 358,Villupuram,11.89001,79.59646,13000,8950,APMC Market,Open
+MK0359,Ramanathapuram Agricultural Market 359,Ramanathapuram,9.38646,78.88659,5500,4575,Vegetable Market,Open
+MK0360,Tirunelveli Agricultural Market 360,Tirunelveli,8.8006,77.77394,3500,1775,Wholesale Market,Open
+MK0361,Chengalpattu Agricultural Market 361,Chengalpattu,12.6452,79.87347,16000,7400,Retail Distribution Hub,Open
+MK0362,Thanjavur Agricultural Market 362,Thanjavur,10.71046,79.24373,5000,4750,Farmers Market,Open
+MK0363,Kanchipuram Agricultural Market 363,Kanchipuram,12.91279,79.77777,9000,4100,Vegetable Market,Open
+MK0364,Dindigul Agricultural Market 364,Dindigul,10.47047,78.06192,9500,1675,Retail Distribution Hub,Open
+MK0365,Nagapattinam Agricultural Market 365,Nagapattinam,10.85591,79.75243,4000,1100,APMC Market,Limited
+MK0366,Tirunelveli Agricultural Market 366,Tirunelveli,8.6827,77.72889,24500,11425,APMC Market,Open
+MK0367,Nagapattinam Agricultural Market 367,Nagapattinam,10.78261,79.77172,15000,13750,Vegetable Market,Open
+MK0368,Ramanathapuram Agricultural Market 368,Ramanathapuram,9.48094,78.94256,14500,3925,Farmers Market,Open
+MK0369,Hosur Agricultural Market 369,Hosur,12.72856,77.75077,11000,3150,Retail Distribution Hub,Open
+MK0370,Madurai Agricultural Market 370,Madurai,9.99293,78.23628,12500,5875,Farmers Market,Open
+MK0371,Dindigul Agricultural Market 371,Dindigul,10.48602,77.94932,16500,8725,Retail Distribution Hub,Open
+MK0372,Theni Agricultural Market 372,Theni,10.00606,77.57031,26000,10400,Wholesale Market,Open
+MK0373,Karur Agricultural Market 373,Karur,11.07408,78.14156,29500,10175,APMC Market,Open
+MK0374,Dindigul Agricultural Market 374,Dindigul,10.30176,77.96347,15000,8500,Vegetable Market,Open
+MK0375,Ramanathapuram Agricultural Market 375,Ramanathapuram,9.3597,78.79185,20500,4075,APMC Market,Open
+MK0376,Ramanathapuram Agricultural Market 376,Ramanathapuram,9.44377,78.77298,27000,7550,Wholesale Market,Open
+MK0377,Theni Agricultural Market 377,Theni,10.04308,77.50913,20000,18500,Farmers Market,Open
+MK0378,Kanyakumari Agricultural Market 378,Kanyakumari,8.13469,77.62922,30000,19250,APMC Market,Open
+MK0379,Dharmapuri Agricultural Market 379,Dharmapuri,12.22892,78.27686,13500,2525,Retail Distribution Hub,Open
+MK0380,Tiruppur Agricultural Market 380,Tiruppur,11.21851,77.45595,3500,2775,Vegetable Market,Open
+MK0381,Nagapattinam Agricultural Market 381,Nagapattinam,10.82764,79.95235,2000,550,Farmers Market,Open
+MK0382,Namakkal Agricultural Market 382,Namakkal,11.17245,78.08863,10500,6825,Wholesale Market,Open
+MK0383,Salem Agricultural Market 383,Salem,11.7769,78.25679,7500,4375,Farmers Market,Open
+MK0384,Chengalpattu Agricultural Market 384,Chengalpattu,12.70446,79.95508,24000,7350,Farmers Market,Open
+MK0385,Tirunelveli Agricultural Market 385,Tirunelveli,8.78334,77.72286,2500,1375,APMC Market,Open
+MK0386,Karur Agricultural Market 386,Karur,11.05797,78.16006,8000,1200,Farmers Market,Open
+MK0387,Vellore Agricultural Market 387,Vellore,12.84218,79.09124,2000,1050,APMC Market,Open
+MK0388,Trichy Agricultural Market 388,Trichy,10.76067,78.77713,26000,14650,Farmers Market,Open
+MK0389,Namakkal Agricultural Market 389,Namakkal,11.30321,78.24177,14000,5350,Wholesale Market,Open
+MK0390,Chennai Agricultural Market 390,Chennai,13.12017,80.35754,18000,10450,Wholesale Market,Open
+MK0391,Sivaganga Agricultural Market 391,Sivaganga,9.86053,78.38472,29000,18850,Retail Distribution Hub,Open
+MK0392,Chennai Agricultural Market 392,Chennai,13.02332,80.25762,17500,12375,Vegetable Market,Open
+MK0393,Theni Agricultural Market 393,Theni,9.98692,77.57881,12500,1875,Vegetable Market,Open
+MK0394,Trichy Agricultural Market 394,Trichy,10.86145,78.77216,8500,4025,Retail Distribution Hub,Open
+MK0395,Ramanathapuram Agricultural Market 395,Ramanathapuram,9.40129,78.78352,5000,750,APMC Market,Open
+MK0396,Hosur Agricultural Market 396,Hosur,12.74951,77.76043,22000,7300,Farmers Market,Open
+MK0397,Salem Agricultural Market 397,Salem,11.56512,78.14412,13500,2525,Vegetable Market,Open
+MK0398,Kanyakumari Agricultural Market 398,Kanyakumari,7.99527,77.52585,28500,11275,Vegetable Market,Open
+MK0399,Thanjavur Agricultural Market 399,Thanjavur,10.81114,79.09994,5000,3500,Retail Distribution Hub,Open
+MK0400,Nagapattinam Agricultural Market 400,Nagapattinam,10.83122,79.74184,7500,2875,Wholesale Market,Open
+MK0401,Theni Agricultural Market 401,Theni,10.06012,77.39717,16000,15400,Farmers Market,Open
+MK0402,Krishnagiri Agricultural Market 402,Krishnagiri,12.46035,78.20361,19500,14175,Retail Distribution Hub,Open
+MK0403,Ramanathapuram Agricultural Market 403,Ramanathapuram,9.26337,78.88833,3000,2200,Wholesale Market,Open
+MK0404,Coimbatore Agricultural Market 404,Coimbatore,10.95605,77.02358,13500,7025,Vegetable Market,Open
+MK0405,Ramanathapuram Agricultural Market 405,Ramanathapuram,9.40682,78.81999,24500,12175,Farmers Market,Open
+MK0406,Nagapattinam Agricultural Market 406,Nagapattinam,10.77729,79.83283,9000,5350,APMC Market,Open
+MK0407,Kanyakumari Agricultural Market 407,Kanyakumari,8.16923,77.44217,9000,4100,Wholesale Market,Open
+MK0408,Krishnagiri Agricultural Market 408,Krishnagiri,12.47142,78.26594,14500,13175,APMC Market,Open
+MK0409,Vellore Agricultural Market 409,Vellore,12.86392,79.15121,18000,9450,Wholesale Market,Open
+MK0410,Hosur Agricultural Market 410,Hosur,12.6995,77.89293,9500,3175,Wholesale Market,Open
+MK0411,Ramanathapuram Agricultural Market 411,Ramanathapuram,9.4261,78.81212,17500,7375,Farmers Market,Open
+MK0412,Chennai Agricultural Market 412,Chennai,13.19775,80.23332,13500,7275,Vegetable Market,Open
+MK0413,Hosur Agricultural Market 413,Hosur,12.6334,77.78541,10000,7500,Farmers Market,Limited
+MK0414,Madurai Agricultural Market 414,Madurai,10.01561,78.01837,29500,18675,Retail Distribution Hub,Open
+MK0415,Dharmapuri Agricultural Market 415,Dharmapuri,12.03741,78.07356,4000,1350,Retail Distribution Hub,Limited
+MK0416,Kanchipuram Agricultural Market 416,Kanchipuram,12.83503,79.6058,21000,9650,Wholesale Market,Open
+MK0417,Theni Agricultural Market 417,Theni,9.91791,77.5103,18000,9950,Retail Distribution Hub,Open
+MK0418,Karur Agricultural Market 418,Karur,11.06381,78.0794,15000,9000,Wholesale Market,Open
+MK0419,Erode Agricultural Market 419,Erode,11.27537,77.6934,13500,7775,Vegetable Market,Open
+MK0420,Namakkal Agricultural Market 420,Namakkal,11.3143,78.08797,7500,2375,Farmers Market,Open
+MK0421,Thoothukudi Agricultural Market 421,Thoothukudi,8.85118,78.18803,9000,3100,Farmers Market,Open
+MK0422,Ramanathapuram Agricultural Market 422,Ramanathapuram,9.27549,78.72662,20500,4825,APMC Market,Open
+MK0423,Erode Agricultural Market 423,Erode,11.45899,77.75388,25000,24250,Farmers Market,Open
+MK0424,Vellore Agricultural Market 424,Vellore,12.94304,79.04638,18000,9950,Vegetable Market,Open
+MK0425,Nagapattinam Agricultural Market 425,Nagapattinam,10.86116,79.76099,26500,10725,Vegetable Market,Limited
+MK0426,Namakkal Agricultural Market 426,Namakkal,11.12596,78.18709,7500,2875,APMC Market,Open
+MK0427,Kanchipuram Agricultural Market 427,Kanchipuram,12.78567,79.62998,3500,3275,Farmers Market,Open
+MK0428,Cuddalore Agricultural Market 428,Cuddalore,11.63099,79.86517,28500,23775,APMC Market,Open
+MK0429,Chennai Agricultural Market 429,Chennai,13.04209,80.2976,11500,1725,APMC Market,Open
+MK0430,Erode Agricultural Market 430,Erode,11.45299,77.62887,25000,4500,Retail Distribution Hub,Open
+MK0431,Ramanathapuram Agricultural Market 431,Ramanathapuram,9.26347,78.92944,23500,23025,APMC Market,Open
+MK0432,Nagapattinam Agricultural Market 432,Nagapattinam,10.7338,79.73575,4500,4175,Retail Distribution Hub,Open
+MK0433,Kanchipuram Agricultural Market 433,Kanchipuram,12.85881,79.59256,17000,10800,Wholesale Market,Open
+MK0434,Thanjavur Agricultural Market 434,Thanjavur,10.83051,79.12817,2000,1050,Farmers Market,Open
+MK0435,Ramanathapuram Agricultural Market 435,Ramanathapuram,9.32582,78.87902,30000,24000,Wholesale Market,Open
+MK0436,Trichy Agricultural Market 436,Trichy,10.8022,78.7658,2500,1375,Wholesale Market,Open
+MK0437,Theni Agricultural Market 437,Theni,9.932,77.53312,10000,4750,Retail Distribution Hub,Open
+MK0438,Tiruppur Agricultural Market 438,Tiruppur,11.10998,77.43834,12000,10050,Vegetable Market,Open
+MK0439,Kanchipuram Agricultural Market 439,Kanchipuram,12.86933,79.79082,12000,9300,Farmers Market,Open
+MK0440,Sivaganga Agricultural Market 440,Sivaganga,9.89905,78.56297,12000,8800,Vegetable Market,Open
+MK0441,Kanchipuram Agricultural Market 441,Kanchipuram,12.86583,79.80281,26000,25400,Wholesale Market,Open
+MK0442,Ramanathapuram Agricultural Market 442,Ramanathapuram,9.38003,78.81183,18000,10450,Vegetable Market,Open
+MK0443,Chennai Agricultural Market 443,Chennai,12.99484,80.1804,10000,8000,Farmers Market,Open
+MK0444,Vellore Agricultural Market 444,Vellore,12.87928,79.21243,26500,22225,Wholesale Market,Open
+MK0445,Krishnagiri Agricultural Market 445,Krishnagiri,12.55003,78.12325,6000,4400,APMC Market,Open
+MK0446,Tiruppur Agricultural Market 446,Tiruppur,11.03348,77.45538,24000,4600,Vegetable Market,Open
+MK0447,Chengalpattu Agricultural Market 447,Chengalpattu,12.64363,79.9317,6500,975,APMC Market,Open
+MK0448,Hosur Agricultural Market 448,Hosur,12.80307,77.75478,19000,14600,Retail Distribution Hub,Open
+MK0449,Coimbatore Agricultural Market 449,Coimbatore,11.02735,76.8524,13000,6700,Wholesale Market,Open
+MK0450,Tiruppur Agricultural Market 450,Tiruppur,11.04503,77.26103,14500,6175,APMC Market,Open
+MK0451,Hosur Agricultural Market 451,Hosur,12.81108,77.72764,9000,6600,Farmers Market,Open
+MK0452,Trichy Agricultural Market 452,Trichy,10.85976,78.62617,4000,2850,Wholesale Market,Open
+MK0453,Chennai Agricultural Market 453,Chennai,12.9793,80.29118,17500,11875,Vegetable Market,Open
+MK0454,Karur Agricultural Market 454,Karur,10.89554,78.01032,19000,4600,APMC Market,Open
+MK0455,Cuddalore Agricultural Market 455,Cuddalore,11.74701,79.71618,28000,25700,Retail Distribution Hub,Open
+MK0456,Tirunelveli Agricultural Market 456,Tirunelveli,8.65934,77.74932,20500,5075,Wholesale Market,Open
+MK0457,Trichy Agricultural Market 457,Trichy,10.83786,78.81754,11000,9150,Wholesale Market,Open
+MK0458,Erode Agricultural Market 458,Erode,11.38838,77.69675,7000,6300,Farmers Market,Open
+MK0459,Tiruppur Agricultural Market 459,Tiruppur,11.11472,77.27137,15000,4750,APMC Market,Open
+MK0460,Trichy Agricultural Market 460,Trichy,10.84913,78.80307,27500,18875,Vegetable Market,Open
+MK0461,Erode Agricultural Market 461,Erode,11.40888,77.62338,12500,5875,Vegetable Market,Open
+MK0462,Krishnagiri Agricultural Market 462,Krishnagiri,12.57575,78.30906,29500,28675,Wholesale Market,Open
+MK0463,Namakkal Agricultural Market 463,Namakkal,11.1202,78.22923,24500,10175,APMC Market,Open
+MK0464,Namakkal Agricultural Market 464,Namakkal,11.27096,78.11182,18000,10200,Wholesale Market,Open
+MK0465,Trichy Agricultural Market 465,Trichy,10.81467,78.62596,5000,3000,Vegetable Market,Open
+MK0466,Dindigul Agricultural Market 466,Dindigul,10.3283,77.94348,20500,4825,Farmers Market,Open
+MK0467,Dharmapuri Agricultural Market 467,Dharmapuri,12.10827,78.18255,21000,8900,APMC Market,Open
+MK0468,Villupuram Agricultural Market 468,Villupuram,11.98892,79.56772,15500,3575,Farmers Market,Open
+MK0469,Kanchipuram Agricultural Market 469,Kanchipuram,12.92602,79.78483,24000,19600,Farmers Market,Open
+MK0470,Thanjavur Agricultural Market 470,Thanjavur,10.68963,79.20413,13000,11950,Vegetable Market,Open
+MK0471,Vellore Agricultural Market 471,Vellore,12.88915,79.07129,23500,15525,Farmers Market,Open
+MK0472,Vellore Agricultural Market 472,Vellore,12.85991,79.24604,4000,2850,APMC Market,Open
+MK0473,Madurai Agricultural Market 473,Madurai,10.02644,78.08402,2000,1550,Wholesale Market,Open
+MK0474,Tiruppur Agricultural Market 474,Tiruppur,11.11173,77.3361,21500,17975,APMC Market,Open
+MK0475,Karur Agricultural Market 475,Karur,10.8416,77.98098,30000,8000,APMC Market,Open
+MK0476,Chennai Agricultural Market 476,Chennai,12.97028,80.2476,5500,5075,Wholesale Market,Open
+MK0477,Nagapattinam Agricultural Market 477,Nagapattinam,10.84372,79.93863,19000,8600,Retail Distribution Hub,Open
+MK0478,Chennai Agricultural Market 478,Chennai,13.17402,80.1799,14000,2600,Farmers Market,Open
+MK0479,Ramanathapuram Agricultural Market 479,Ramanathapuram,9.37998,78.76792,22000,12550,APMC Market,Open
+MK0480,Chengalpattu Agricultural Market 480,Chengalpattu,12.57809,80.02415,17500,13875,Vegetable Market,Open
+MK0481,Krishnagiri Agricultural Market 481,Krishnagiri,12.6344,78.20236,20500,15825,Farmers Market,Open
+MK0482,Theni Agricultural Market 482,Theni,10.04603,77.54163,27500,25125,Farmers Market,Open
+MK0483,Coimbatore Agricultural Market 483,Coimbatore,11.05996,77.0236,26500,15975,APMC Market,Open
+MK0484,Cuddalore Agricultural Market 484,Cuddalore,11.69891,79.85293,12500,3625,Retail Distribution Hub,Open
+MK0485,Madurai Agricultural Market 485,Madurai,10.01372,78.14508,7500,2875,Vegetable Market,Open
+MK0486,Vellore Agricultural Market 486,Vellore,12.92661,79.21406,8000,5700,Vegetable Market,Open
+MK0487,Theni Agricultural Market 487,Theni,10.10499,77.48917,13000,4950,Farmers Market,Open
+MK0488,Cuddalore Agricultural Market 488,Cuddalore,11.7565,79.73928,22500,8125,Farmers Market,Open
+MK0489,Erode Agricultural Market 489,Erode,11.353,77.78363,7000,6050,Retail Distribution Hub,Open
+MK0490,Karur Agricultural Market 490,Karur,10.84891,78.04363,4500,1925,Retail Distribution Hub,Open
+MK0491,Chengalpattu Agricultural Market 491,Chengalpattu,12.59052,80.09891,20500,14325,APMC Market,Open
+MK0492,Vellore Agricultural Market 492,Vellore,12.91431,79.19349,27500,17625,APMC Market,Open
+MK0493,Dharmapuri Agricultural Market 493,Dharmapuri,12.10917,78.24952,4000,3600,Retail Distribution Hub,Open
+MK0494,Coimbatore Agricultural Market 494,Coimbatore,10.98142,77.00945,7500,5125,Vegetable Market,Open
+MK0495,Erode Agricultural Market 495,Erode,11.23377,77.79594,3000,2700,APMC Market,Open
+MK0496,Madurai Agricultural Market 496,Madurai,9.8767,78.15148,4000,2600,Retail Distribution Hub,Open
+MK0497,Cuddalore Agricultural Market 497,Cuddalore,11.81252,79.72364,15500,3325,Vegetable Market,Open
+MK0498,Coimbatore Agricultural Market 498,Coimbatore,10.98874,77.0192,17500,9125,APMC Market,Open
+MK0499,Karur Agricultural Market 499,Karur,10.96988,78.16581,4500,1925,Vegetable Market,Open
+MK0500,Chengalpattu Agricultural Market 500,Chengalpattu,12.64619,80.09412,29500,22675,Farmers Market,Open

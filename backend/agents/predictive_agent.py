@@ -95,6 +95,11 @@ def predictive_agent(sensor_data, soil_result, vision_result):
         "predicted_yield_tons_per_acre":
             predicted_yield,
 
+        "expected_surplus_kg": round(
+            predicted_yield * 20000,
+            2
+        ),
+
         "crop_stress":
             stress,
 

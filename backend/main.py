@@ -1,5 +1,5 @@
 # main.py
-
+from relief import relief_agent
 import asyncio
 import json
 import threading
@@ -11,6 +11,7 @@ from fastapi import (
     WebSocket,
     WebSocketDisconnect
 )
+from fastapi.staticfiles import StaticFiles
 
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -29,6 +30,14 @@ from metrics import (
 )
 
 from agents.soil_weather_agent import soil_weather_agent
+from agent2.vision_agent import router as agent2_router
+from agent4.action_agent import router as agent4_router
+from relief import ReliefAgent
+from pydantic import BaseModel
+from typing import Optional
+
+
+
 
 
 # ============================================================
@@ -57,6 +66,29 @@ app = FastAPI(
 
     version="2.0"
 )
+
+app.include_router(agent2_router)
+app.include_router(agent4_router)
+
+class ReliefChatRequest(BaseModel):
+    message: str
+    language: Optional[str] = "English"
+
+relief_agent = ReliefAgent()
+
+
+@app.get("/relief/schemes")
+def get_relief_schemes():
+    return relief_agent.schemes
+
+@app.post("/relief/chat")
+def post_relief_chat(req: ReliefChatRequest):
+    try:
+        return relief_agent.chat(req.message, req.language)
+    except Exception as e:
+        print(f"Relief chat endpoint error: {e}")
+        return relief_agent.get_fallback_response(relief_agent.match_schemes(req.message), req.language)
+app.mount("/ui", StaticFiles(directory=".."), name="ui")
 
 
 # ============================================================
@@ -720,3 +752,14 @@ def health():
         "websocket_clients":
             len(connected_clients)
     }
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run(
+        "main:app",
+        host="127.0.0.1",
+        port=8000,
+        reload=True
+    )

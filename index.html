@@ -3,383 +3,968 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>AgriTwin AI | Smart Farm</title>
-
+    <title>AgriLoop AI | Autonomous Precision Agriculture</title>
+    <!-- Google Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- ================= HEADER ================= -->
+    <!-- ================= BACKGROUND EFFECT ================= -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
 
-    <header class="header">
-
-        <div>
-            <h1>🌱 AgriTwin AI</h1>
-            <p>Autonomous Precision Agriculture Digital Twin</p>
+    <!-- ================= AUTHENTICATION CONTAINER ================= -->
+    <div id="authContainer" class="auth-wrapper">
+        <!-- Auth Brand Left Panel (Hidden on Mobile) -->
+        <div class="auth-brand-panel">
+            <div class="auth-brand-glow"></div>
+            <div class="auth-brand-content">
+                <span class="auth-brand-logo-icon">🌱</span>
+                <h1 class="auth-brand-title">AgriLoop AI</h1>
+                <p class="auth-brand-subtitle">Autonomous Precision Agriculture Control Center</p>
+                <div class="auth-visual-grid">
+                    <div class="visual-node active">
+                        <span class="node-icon">📊</span>
+                        <span>Telemetry Monitoring</span>
+                    </div>
+                    <div class="visual-node">
+                        <span class="node-icon">👁️</span>
+                        <span>Vision Diagnosis</span>
+                    </div>
+                    <div class="visual-node">
+                        <span class="node-icon">📈</span>
+                        <span>Yield Prediction</span>
+                    </div>
+                    <div class="visual-node">
+                        <span class="node-icon">🚚</span>
+                        <span>Logistics Actuation</span>
+                    </div>
+                </div>
+                <div class="auth-brand-footer">
+                    <span class="secure-badge">🔒 Secure Farmer Access</span>
+                </div>
+            </div>
         </div>
 
-        <div class="connection">
-            <span id="statusDot"></span>
-            <span id="connectionStatus">
-                Connecting...
-            </span>
+        <!-- Auth Form Right Panel -->
+        <div class="auth-form-panel">
+            
+            <!-- 1. LOGIN CARD -->
+            <div class="glass-card auth-card" id="loginCard">
+                <div class="auth-card-header">
+                    <div class="mobile-logo-header">
+                        <span>🌱</span>
+                        <h2>AgriLoop AI</h2>
+                        <p>Autonomous Precision Agriculture Control Center</p>
+                    </div>
+                    <div class="auth-status-bar">
+                        <span class="status-glow-dot bg-online"></span>
+                        <span class="status-text">● Secure Login</span>
+                    </div>
+                    <h3>Welcome Back</h3>
+                    <p class="text-secondary">Sign in to your farmer console</p>
+                </div>
+                
+                <form id="loginForm" class="auth-form mt-16" onsubmit="event.preventDefault(); handleLogin();">
+                    <div class="input-group">
+                        <label for="loginIdentifier">Mobile Number or Email</label>
+                        <input type="text" id="loginIdentifier" placeholder="Enter mobile or email" required>
+                        <span class="error-feedback" id="errLoginIdentifier"></span>
+                    </div>
+                    <div class="input-group mt-16">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" placeholder="••••••••" required>
+                        <span class="error-feedback" id="errLoginPassword"></span>
+                    </div>
+                    <div class="form-actions mt-16">
+                        <a href="#" class="auth-link" onclick="showCard('forgotCard')">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block btn-large mt-16" id="btnLoginSubmit">
+                        SIGN IN
+                    </button>
+                    
+                    <p class="auth-footer-text mt-16">
+                        New farmer? <a href="#" class="auth-link" onclick="showCard('signUpCard')">Create Account</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- 2. SIGN UP CARD -->
+            <div class="glass-card auth-card hidden" id="signUpCard">
+                <div class="auth-card-header">
+                    <h3>Create Farmer Account</h3>
+                    <p class="text-secondary">Register your farm to access autonomous agricultural intelligence</p>
+                </div>
+                
+                <form id="signUpForm" class="auth-form mt-16" onsubmit="event.preventDefault(); handleSignUp();">
+                    <!-- SECTION 1 — PERSONAL DETAILS -->
+                    <div class="form-section">
+                        <h4 class="form-section-title">Section 1: Personal Details</h4>
+                        <div class="input-group">
+                            <label for="signUpName">Full Name</label>
+                            <input type="text" id="signUpName" placeholder="Enter full name" required>
+                            <span class="error-feedback" id="errSignUpName"></span>
+                        </div>
+                        <div class="grid-2-col mt-12">
+                            <div class="input-group">
+                                <label for="signUpMobile">Mobile Number</label>
+                                <input type="tel" id="signUpMobile" placeholder="e.g. 9876543210" required>
+                                <span class="error-feedback" id="errSignUpMobile"></span>
+                            </div>
+                            <div class="input-group">
+                                <label for="signUpEmail">Email Address</label>
+                                <input type="email" id="signUpEmail" placeholder="farmer@example.com" required>
+                                <span class="error-feedback" id="errSignUpEmail"></span>
+                            </div>
+                        </div>
+                        <div class="grid-2-col mt-12">
+                            <div class="input-group">
+                                <label for="signUpPassword">Password</label>
+                                <input type="password" id="signUpPassword" placeholder="Min. 8 characters" required>
+                                <span class="error-feedback" id="errSignUpPassword"></span>
+                            </div>
+                            <div class="input-group">
+                                <label for="signUpConfirmPassword">Confirm Password</label>
+                                <input type="password" id="signUpConfirmPassword" placeholder="Repeat password" required>
+                                <span class="error-feedback" id="errSignUpConfirmPassword"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 2 — FARM DETAILS -->
+                    <div class="form-section mt-16">
+                        <h4 class="form-section-title">Section 2: Farm Details</h4>
+                        <div class="grid-2-col">
+                            <div class="input-group">
+                                <label for="signUpFarmerId">Farmer/Farm ID</label>
+                                <input type="text" id="signUpFarmerId" value="FARM001" placeholder="e.g. FARM001" required>
+                                <span class="error-feedback" id="errSignUpFarmerId"></span>
+                            </div>
+                            <div class="input-group">
+                                <label for="signUpCrop">Primary Crop</label>
+                                <input type="text" id="signUpCrop" value="Tomato" placeholder="e.g. Tomato" required>
+                                <span class="error-feedback" id="errSignUpCrop"></span>
+                            </div>
+                        </div>
+                        <div class="grid-2-col mt-12">
+                            <div class="input-group">
+                                <label for="signUpFarmLocation">Farm Location (City)</label>
+                                <input type="text" id="signUpFarmLocation" value="Vellore" placeholder="e.g. Vellore" required>
+                                <span class="error-feedback" id="errSignUpFarmLocation"></span>
+                            </div>
+                            <div class="input-group">
+                                <label for="signUpFarmArea">Farm Area (acres)</label>
+                                <input type="number" id="signUpFarmArea" value="5" min="0.1" step="0.1" required>
+                                <span class="error-feedback" id="errSignUpFarmArea"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 3 — KYC / IDENTITY REFERENCE -->
+                    <div class="form-section mt-16">
+                        <h4 class="form-section-title">Section 3: KYC Details (Demo Verification Only)</h4>
+                        <p class="kyc-warning-text">Demo verification only — do not enter real government ID numbers.</p>
+                        
+                        <div class="grid-2-col mt-8">
+                            <div class="input-group">
+                                <label for="signUpKycType">KYC Verification Type</label>
+                                <select id="signUpKycType" required>
+                                    <option value="Farmer ID" selected>Farmer ID</option>
+                                    <option value="Voter ID">Voter ID</option>
+                                    <option value="Other Government ID">Other Government ID</option>
+                                </select>
+                                <span class="error-feedback" id="errSignUpKycType"></span>
+                            </div>
+                            <div class="input-group">
+                                <label for="signUpKycRef">Verification Reference ID</label>
+                                <input type="text" id="signUpKycRef" value="FARM-KYC-4821" placeholder="e.g. FARM-KYC-4821" required>
+                                <span class="error-feedback" id="errSignUpKycRef"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="kyc-verified-badge mt-12">
+                            <span class="status-glow-dot bg-online"></span>
+                            <span>✓ Identity Reference Verified</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-large mt-16" id="btnSignUpSubmit">
+                        CREATE ACCOUNT
+                    </button>
+                    
+                    <p class="auth-footer-text mt-16">
+                        Already registered? <a href="#" class="auth-link" onclick="showCard('loginCard')">Sign In</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- 3. FORGOT PASSWORD CARD -->
+            <div class="glass-card auth-card hidden" id="forgotCard">
+                <div class="auth-card-header">
+                    <h3>Forgot Password</h3>
+                    <p class="text-secondary">Reset your password via verified mobile or email</p>
+                </div>
+                
+                <!-- Step A: Enter Identifier -->
+                <div id="forgotStep1">
+                    <form onsubmit="event.preventDefault(); sendMockOTP();" class="auth-form mt-16">
+                        <div class="input-group">
+                            <label for="forgotIdentifier">Mobile Number or Email</label>
+                            <input type="text" id="forgotIdentifier" placeholder="Enter registered mobile or email" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large mt-16">
+                            SEND OTP
+                        </button>
+                        <p class="auth-footer-text mt-16">
+                            Back to <a href="#" class="auth-link" onclick="showCard('loginCard')">Sign In</a>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Step B: Verify OTP -->
+                <div id="forgotStep2" class="hidden">
+                    <div class="kyc-verified-badge mt-12 mb-12" style="background: rgba(59, 130, 246, 0.08); border-color: rgba(59, 130, 246, 0.25);">
+                        <span style="color: #60a5fa;">💬 Verification code sent! Use Demo OTP: <strong>123456</strong></span>
+                    </div>
+                    <form onsubmit="event.preventDefault(); verifyMockOTP();" class="auth-form">
+                        <div class="input-group">
+                            <label for="forgotOtp">Enter 6-Digit OTP</label>
+                            <input type="text" id="forgotOtp" maxlength="6" placeholder="******" required>
+                            <span class="error-feedback" id="errForgotOtp"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large mt-16">
+                            VERIFY OTP
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Step C: Reset Password -->
+                <div id="forgotStep3" class="hidden">
+                    <form onsubmit="event.preventDefault(); resetForgotPwd();" class="auth-form">
+                        <div class="input-group">
+                            <label for="forgotNewPassword">New Password</label>
+                            <input type="password" id="forgotNewPassword" placeholder="Min. 8 characters" required>
+                            <span class="error-feedback" id="errForgotNewPassword"></span>
+                        </div>
+                        <div class="input-group mt-12">
+                            <label for="forgotConfirmPassword">Confirm New Password</label>
+                            <input type="password" id="forgotConfirmPassword" placeholder="Repeat new password" required>
+                            <span class="error-feedback" id="errForgotConfirmPassword"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-large mt-16">
+                            RESET PASSWORD
+                        </button>
+                    </form>
+                </div>
+            </div>
+
         </div>
+    </div>
 
-    </header>
+    <!-- ================= DASHBOARD MAIN CONTAINER ================= -->
+    <div id="dashboardContainer" class="hidden">
 
+        <!-- ================= HEADER ================= -->
+        <header class="header">
+            <div class="header-logo">
+                <h1>🌱 AgriLoop AI</h1>
+                <p>Autonomous Precision Agriculture Control Center</p>
+            </div>
+            <div class="header-status">
+                <!-- Farmer Profile Mini Widget -->
+                <div class="farmer-profile-widget" id="farmerProfileWidget">
+                    <div class="profile-info-brief">
+                        <span class="profile-farmer-name" id="headerFarmerName">Demo Farmer</span>
+                        <span class="profile-farm-id" id="headerFarmId">Farm ID: FARM001</span>
+                    </div>
+                    <div class="profile-status-badge">
+                        <span class="status-glow-dot bg-online"></span>
+                        <span class="profile-status-text">● VERIFIED</span>
+                    </div>
+                    <div class="profile-dropdown-container">
+                        <button class="profile-menu-trigger" id="profileMenuTrigger">👤 Menu ▾</button>
+                        <div class="profile-dropdown-menu hidden" id="profileDropdownMenu">
+                            <div class="dropdown-header">
+                                <strong id="dropdownFarmerName">Demo Farmer</strong>
+                                <span id="dropdownFarmerEmail">farmer@example.com</span>
+                            </div>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item" onclick="showProfileModal('profile')">👤 Profile Details</a>
+                            <a href="#" class="dropdown-item" onclick="showProfileModal('farm')">🚜 Farm Details</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-danger" onclick="handleLogout()">🚪 Logout</a>
+                        </div>
+                    </div>
+                </div>
 
-    <!-- ================= FARM INFO ================= -->
+                <div id="demoModeBadge" class="demo-badge">DEMO MODE</div>
+                <div class="connection-status">
+                    <span id="statusDot"></span>
+                    <span id="connectionStatus">Connecting System...</span>
+                </div>
+            </div>
+        </header>
 
-    <section class="farm-info">
-
-        <div class="farm-card">
-            <span>Farm ID</span>
-            <strong id="farmId">--</strong>
+    <!-- ================= TOP STATS / FARM INFO ================= -->
+    <section class="farm-info-bar">
+        <div class="stat-card">
+            <span class="stat-label">Farm ID</span>
+            <strong id="farmId" class="stat-val">FARM001</strong>
         </div>
-
-        <div class="farm-card">
-            <span>Crop</span>
-            <strong id="crop">--</strong>
+        <div class="stat-card">
+            <span class="stat-label">Crop Type</span>
+            <strong id="crop" class="stat-val">Tomato</strong>
         </div>
-
-        <div class="farm-card">
-            <span>System</span>
-            <strong>ONLINE</strong>
+        <div class="stat-card">
+            <span class="stat-label">System Status</span>
+            <strong class="stat-val status-online">● ONLINE</strong>
         </div>
-
-        <div class="farm-card">
-            <span>Last Update</span>
-            <strong id="lastUpdate">--</strong>
+        <div class="stat-card">
+            <span class="stat-label">Last Analysis</span>
+            <strong id="lastUpdate" class="stat-val">--:--:--</strong>
         </div>
-
     </section>
 
+    <!-- ================= MAIN LAYOUT ================= -->
+    <main class="dashboard-grid">
+        
+        <!-- LEFT COLUMN: USER INTERACTIONS & OUTCOMES -->
+        <div class="grid-col left-col">
+            
+            <!-- CROP VISION (IMAGE CARD) -->
+            <div class="glass-card crop-vision-card">
+                <div class="card-header">
+                    <h2>📸 Crop Vision</h2>
+                    <span class="badge badge-primary">Model input</span>
+                </div>
+                <p class="card-desc">Upload or capture a photo of the crop leaf to run the AI disease and stress analysis.</p>
+                
+                <!-- Preview area -->
+                <div class="image-preview-container" id="imagePreviewContainer">
+                    <div class="preview-placeholder" id="previewPlaceholder">
+                        <span class="placeholder-icon">📷</span>
+                        <p>No crop image loaded</p>
+                        <span>Select file or take photo to begin</span>
+                    </div>
+                    <img id="imagePreview" src="" alt="Crop Preview" class="hidden">
+                    <div class="scanning-overlay hidden" id="scanningOverlay">
+                        <div class="scanner-line"></div>
+                    </div>
+                </div>
 
-    <!-- ================= SENSOR SECTION ================= -->
+                <!-- Error Container -->
+                <div class="error-container hidden" id="errorContainer">
+                    <span class="error-icon">⚠️</span>
+                    <span class="error-text" id="errorText">Error message here</span>
+                </div>
 
-    <main>
+                <!-- Input actions -->
+                <div class="vision-actions">
+                    <input type="file" id="imageInput" accept="image/*" class="hidden">
+                    <input type="file" id="cameraInput" accept="image/*" capture="environment" class="hidden">
+                    
+                    <button class="btn btn-secondary" id="btnUpload">
+                        <span>📁</span> Upload Crop Image
+                    </button>
+                    <button class="btn btn-secondary" id="btnCapture">
+                        <span>📷</span> Capture Image
+                    </button>
+                </div>
 
-        <div class="section-title">
-            <div>
-                <h2>Live Farm Telemetry</h2>
-                <p>Real-time IoT sensor data</p>
+                <button class="btn btn-primary btn-block btn-large disabled" id="btnAnalyze" disabled>
+                    ⚡ Analyze Crop
+                </button>
             </div>
 
-            <div class="live-badge">
-                ● LIVE
+            <!-- AGENT FLOW VISUALIZATION -->
+            <div class="glass-card flow-card">
+                <div class="card-header">
+                    <h2>🔄 Agent Flow Pipeline</h2>
+                </div>
+                <div class="pipeline-visual">
+                    <div class="pipeline-node" id="nodeAgent1">
+                        <div class="node-icon">🤖</div>
+                        <span class="node-name">Agent 1<br><small>Telemetry</small></span>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-node" id="nodeAgent2">
+                        <div class="node-icon">👁️</div>
+                        <span class="node-name">Agent 2<br><small>Vision</small></span>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-node" id="nodeAgent3">
+                        <div class="node-icon">📈</div>
+                        <span class="node-name">Agent 3<br><small>Prediction</small></span>
+                    </div>
+                    <div class="pipeline-arrow">➔</div>
+                    <div class="pipeline-node" id="nodeAgent4">
+                        <div class="node-icon">🚚</div>
+                        <span class="node-name">Agent 4<br><small>Actuator</small></span>
+                    </div>
+                </div>
+                <div class="pipeline-status">
+                    <div class="pipeline-status-item" id="pipelineStatus1">
+                        <span class="status-indicator"></span>
+                        <span class="status-msg">Agent 1 — Collecting environmental data</span>
+                    </div>
+                    <div class="pipeline-status-item" id="pipelineStatus2">
+                        <span class="status-indicator"></span>
+                        <span class="status-msg">Agent 2 — Processing crop visual stress</span>
+                    </div>
+                    <div class="pipeline-status-item" id="pipelineStatus3">
+                        <span class="status-indicator"></span>
+                        <span class="status-msg">Agent 3 — Generating yield predictions & surplus</span>
+                    </div>
+                    <div class="pipeline-status-item" id="pipelineStatus4">
+                        <span class="status-indicator"></span>
+                        <span class="status-msg">Agent 4 — Optimizing allocation and dispatching logistics</span>
+                    </div>
+                </div>
             </div>
+
+            <!-- AI RECOMMENDATION PANEL -->
+            <div class="glass-card recommendation-card highlight-card" id="recommendationCard">
+                <div class="card-header">
+                    <h2>💡 AI Recommendation</h2>
+                    <span class="badge badge-accent">Decision output</span>
+                </div>
+                <div class="recommendation-content">
+                    <div class="rec-icon" id="recIcon">🌱</div>
+                    <div class="rec-details">
+                        <h3 id="recTitle">System Ready</h3>
+                        <p id="recText">Upload a crop image and run analysis to receive automated precision-agriculture recommendations.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
+        <!-- RIGHT COLUMN: TELEMETRY & AGENT INSIGHTS -->
+        <div class="grid-col right-col">
 
-        <section class="sensor-grid">
-
-            <!-- Temperature -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon temperature">
-                    🌡️
+            <!-- LIVE SENSOR CARDS -->
+            <div class="glass-card telemetry-grid-card">
+                <div class="card-header">
+                    <h2>📊 Live Farm Telemetry</h2>
+                    <div class="live-tag">● LIVE</div>
                 </div>
-
-                <div class="sensor-info">
-
-                    <span>Temperature</span>
-
-                    <strong id="temperature">
-                        -- °C
-                    </strong>
-
+                <div class="telemetry-grid">
+                    <!-- Temp -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-temp">🌡️</div>
+                        <div class="sensor-info">
+                            <span>Temperature</span>
+                            <strong id="temperature">-- °C</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-temp" id="tempProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <!-- Humidity -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-humidity">💧</div>
+                        <div class="sensor-info">
+                            <span>Humidity</span>
+                            <strong id="humidity">-- %</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-humidity" id="humidityProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <!-- Soil Moisture -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-soil">🌱</div>
+                        <div class="sensor-info">
+                            <span>Soil Moisture</span>
+                            <strong id="soilMoisture">-- %</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-soil" id="soilProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <!-- Rainfall Prob -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-rain">☔</div>
+                        <div class="sensor-info">
+                            <span>Rainfall Chance</span>
+                            <strong id="rainfallProbability">-- %</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-rain" id="rainProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <!-- Soil pH -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-ph">🧪</div>
+                        <div class="sensor-info">
+                            <span>Soil pH</span>
+                            <strong id="soilPh">--</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-ph" id="phProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <!-- Light Level -->
+                    <div class="sensor-card">
+                        <div class="sensor-icon text-light">☀️</div>
+                        <div class="sensor-info">
+                            <span>Light Level</span>
+                            <strong id="light">-- %</strong>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar bg-light" id="lightProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
                 </div>
-
             </div>
 
-
-            <!-- Humidity -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon humidity">
-                    💧
+            <!-- AGENT 1 CARD -->
+            <div class="glass-card agent-card">
+                <div class="card-header">
+                    <h2>🤖 Agent 1 — Farm Intelligence</h2>
+                    <span class="badge badge-success">Context Agent</span>
                 </div>
-
-                <div class="sensor-info">
-
-                    <span>Humidity</span>
-
-                    <strong id="humidity">
-                        -- %
-                    </strong>
-
+                <p class="card-desc">Monitors environmental thresholds and provides real-time climate inputs automatically to Agent 2.</p>
+                <div class="agent-data-panel">
+                    <div class="agent-data-grid">
+                        <div class="agent-data-item">
+                            <span>Active Crop</span>
+                            <strong id="agent1Crop">--</strong>
+                        </div>
+                        <div class="agent-data-item">
+                            <span>Air Temperature</span>
+                            <strong id="agent1Temp">-- °C</strong>
+                        </div>
+                        <div class="agent-data-item">
+                            <span>Relative Humidity</span>
+                            <strong id="agent1Humidity">-- %</strong>
+                        </div>
+                        <div class="agent-data-item">
+                            <span>Soil Moisture</span>
+                            <strong id="agent1Moisture">-- %</strong>
+                        </div>
+                        <div class="agent-data-item">
+                            <span>Rainfall Chance</span>
+                            <strong id="agent1Rainfall">-- %</strong>
+                        </div>
+                    </div>
+                    <div class="agent-data-footer">
+                        <span>🔒 Automatically received from Agent 1 (non-editable)</span>
+                    </div>
                 </div>
-
             </div>
 
-
-            <!-- Soil Moisture -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon soil">
-                    🌱
+            <!-- AGENT 2 CARD -->
+            <div class="glass-card agent-card">
+                <div class="card-header">
+                    <h2>👁️ Agent 2 — Vision / Stress Agent</h2>
+                    <span id="agent2Status" class="status-badge bg-idle">IDLE</span>
                 </div>
+                <p class="card-desc">Processes leaf imagery through MobileNetV2 CNN classifier to detect disease stress and calculate risk.</p>
+                
+                <div class="agent-predictions-panel">
+                    <!-- Progress / Prediction info -->
+                    <div class="predictions-grid">
+                        <div class="pred-item">
+                            <span>Crop Health</span>
+                            <strong id="cropHealth" class="status-text">--</strong>
+                        </div>
+                        <div class="pred-item">
+                            <span>Condition</span>
+                            <strong id="predictedCondition">--</strong>
+                        </div>
+                        <div class="pred-item">
+                            <span>Stress Type</span>
+                            <strong id="stressType">--</strong>
+                        </div>
+                        <div class="pred-item">
+                            <span>Severity</span>
+                            <strong id="severity" class="status-text">--</strong>
+                        </div>
+                    </div>
 
-                <div class="sensor-info">
-
-                    <span>Soil Moisture</span>
-
-                    <strong id="soilMoisture">
-                        -- %
-                    </strong>
-
+                    <!-- Risk meters -->
+                    <div class="risk-meters-panel">
+                        <div class="risk-meter-item">
+                            <div class="meter-info">
+                                <span>Model Confidence</span>
+                                <strong id="confidence">--%</strong>
+                            </div>
+                            <div class="meter-track">
+                                <div class="meter-bar bg-accent" id="confidenceBar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="risk-meter-item">
+                            <div class="meter-info">
+                                <span>Disease Risk</span>
+                                <strong id="diseaseRisk">--%</strong>
+                            </div>
+                            <div class="meter-track">
+                                <div class="meter-bar bg-temp" id="diseaseRiskBar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="risk-meter-item">
+                            <div class="meter-info">
+                                <span>Nutrient Risk</span>
+                                <strong id="nutrientRisk">--%</strong>
+                            </div>
+                            <div class="meter-track">
+                                <div class="meter-bar bg-light" id="nutrientRiskBar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
             </div>
 
-
-            <!-- Light -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon light">
-                    ☀️
+            <!-- AUTONOMOUS FARM DECISION PANEL -->
+            <div class="glass-card decision-panel-card">
+                <div class="card-header">
+                    <h2>🧠 Autonomous Farm Decision</h2>
+                    <span class="badge badge-accent">Combined AI Action</span>
                 </div>
-
-                <div class="sensor-info">
-
-                    <span>Light Level</span>
-
-                    <strong id="light">
-                        -- %
-                    </strong>
-
+                <div class="decision-grid">
+                    <div class="decision-item">
+                        <div class="decision-val" id="decisionIrrigation">MONITOR</div>
+                        <span>Irrigation Actuator</span>
+                    </div>
+                    <div class="decision-item">
+                        <div class="decision-val" id="decisionDisease">LOW</div>
+                        <span>Disease Threat</span>
+                    </div>
+                    <div class="decision-item">
+                        <div class="decision-val" id="decisionHealth">HEALTHY</div>
+                        <span>Crop Health Status</span>
+                    </div>
+                    <div class="decision-item">
+                        <div class="decision-val" id="decisionInspection">NOT REQUIRED</div>
+                        <span>Field Inspection</span>
+                    </div>
                 </div>
-
             </div>
 
-
-            <!-- pH -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon ph">
-                    🧪
-                </div>
-
-                <div class="sensor-info">
-
-                    <span>Soil pH</span>
-
-                    <strong id="soilPh">
-                        --
-                    </strong>
-
-                </div>
-
-            </div>
-
-
-            <!-- Pressure -->
-
-            <div class="sensor-card">
-
-                <div class="sensor-icon pressure">
-                    🌍
-                </div>
-
-                <div class="sensor-info">
-
-                    <span>Atmospheric Pressure</span>
-
-                    <strong id="pressure">
-                        -- hPa
-                    </strong>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= AGENT SECTION ================= -->
-
-        <section class="agent-section">
-
-            <div class="section-title">
-
-                <div>
-                    <h2>🤖 Soil & Weather Agent</h2>
-                    <p>Autonomous environmental analysis</p>
-                </div>
-
-                <div id="riskBadge" class="risk-badge">
-                    WAITING
-                </div>
-
-            </div>
-
-
-            <div class="agent-grid">
-
-
-                <!-- Soil Status -->
-
-                <div class="agent-card">
-
-                    <span>Soil Status</span>
-
-                    <strong id="soilStatus">
-                        --
-                    </strong>
-
-                </div>
-
-
-                <!-- Irrigation -->
-
-                <div class="agent-card">
-
-                    <span>Irrigation Need</span>
-
-                    <strong id="irrigationNeed">
-                        --
-                    </strong>
-
-                </div>
-
-
-                <!-- Temperature Risk -->
-
-                <div class="agent-card">
-
-                    <span>Temperature Risk</span>
-
-                    <strong id="temperatureRisk">
-                        --
-                    </strong>
-
-                </div>
-
-
-                <!-- pH Status -->
-
-                <div class="agent-card">
-
-                    <span>pH Status</span>
-
-                    <strong id="phStatus">
-                        --
-                    </strong>
-
-                </div>
-
-
-                <!-- Overall Risk -->
-
-                <div class="agent-card">
-
-                    <span>Overall Risk</span>
-
-                    <strong id="overallRisk">
-                        --
-                    </strong>
-
-                </div>
-
-            </div>
-
-
-            <!-- ================= WARNINGS ================= -->
-
-            <div class="warnings">
-
-                <h3>⚠️ Agent Warnings</h3>
-
-                <div id="warningsList">
-
-                    <p class="no-warning">
-                        Waiting for agent analysis...
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= SYSTEM FLOW ================= -->
-
-        <section class="flow-section">
-
-            <h2>🔄 Autonomous Data Flow</h2>
-
-            <div class="flow">
-
-                <div class="flow-node">
-                    🌱
-                    <span>IoT Sensors</span>
-                </div>
-
-                <div class="arrow">
-                    →
-                </div>
-
-                <div class="flow-node">
-                    📡
-                    <span>ESP32</span>
-                </div>
-
-                <div class="arrow">
-                    →
-                </div>
-
-                <div class="flow-node">
-                    ☁️
-                    <span>MQTT</span>
-                </div>
-
-                <div class="arrow">
-                    →
-                </div>
-
-                <div class="flow-node">
-                    🤖
-                    <span>AI Agent</span>
-                </div>
-
-                <div class="arrow">
-                    →
-                </div>
-
-                <div class="flow-node">
-                    🖥️
-                    <span>Dashboard</span>
-                </div>
-
-            </div>
-
-        </section>
+        </div>
 
     </main>
 
+    <!-- ================= AGENT 4 SECTION ================= -->
+    <section class="agent4-container" id="agent4Section">
+        <!-- Header Card -->
+        <div class="glass-card agent4-header-card">
+            <div class="agent4-status-header">
+                <div class="status-indicator-group">
+                    <span class="status-glow-dot bg-online"></span>
+                    <span class="status-title-text">AGENT 4 ACTIVE</span>
+                </div>
+                <span class="badge badge-accent">Action & Actuator Agent</span>
+            </div>
+            <h2>AGENT 4 — ACTION & ACTUATOR</h2>
+            <p class="subtitle text-secondary">Surplus Allocation & Logistics Optimization</p>
+            <p class="description">"Converts predicted crop surplus into real-world storage, market and transport actions."</p>
+            
+            <div class="agent4-pipeline-indicator mt-16">
+                <span class="indicator-step">SURPLUS</span>
+                <span class="indicator-arrow">➔</span>
+                <span class="indicator-step">STORAGE</span>
+                <span class="indicator-arrow">➔</span>
+                <span class="indicator-step">MARKET</span>
+                <span class="indicator-arrow">➔</span>
+                <span class="indicator-step">TRANSPORT</span>
+            </div>
+        </div>
 
-    <footer>
+        <!-- Controls panel -->
+        <div class="glass-card control-panel-card mt-16">
+            <div class="card-header border-bottom">
+                <h3>📍 Surplus Allocation Control</h3>
+                <div class="control-actions">
+                    <button class="btn btn-secondary btn-small" id="btnResetInventory">
+                        <span>🔄</span> Reset Inventory
+                    </button>
+                </div>
+            </div>
+            <div class="control-inputs mt-16">
+                <div class="input-group">
+                    <label for="farmLatitude">Farm Latitude</label>
+                    <input type="number" id="farmLatitude" value="12.9716" step="0.0001" min="-90" max="90">
+                </div>
+                <div class="input-group">
+                    <label for="farmLongitude">Farm Longitude</label>
+                    <input type="number" id="farmLongitude" value="79.1596" step="0.0001" min="-180" max="180">
+                </div>
+                <div class="input-group">
+                    <label for="expectedSurplus">Expected Surplus (kg)</label>
+                    <input type="number" id="expectedSurplus" value="100000" min="0">
+                </div>
+            </div>
+            <div class="control-actions-row mt-16">
+                <button class="btn btn-primary btn-block btn-large" id="btnAllocate">
+                    ⚡ ALLOCATE SURPLUS
+                </button>
+            </div>
+        </div>
 
-        <p>
-            AgriTwin AI • Autonomous Agriculture Digital Twin
-        </p>
+        <!-- Empty State Card -->
+        <div class="glass-card empty-state-card mt-16" id="agent4EmptyState">
+            <div class="empty-state-content">
+                <div class="empty-state-icon">🌾</div>
+                <h3>WAITING FOR PREDICTED SURPLUS</h3>
+                <p class="text-secondary">Agent 4 is ready. Waiting for Agent 3 to predict crop surplus.</p>
+                <div class="empty-state-status-badge mt-16">
+                    <span class="status-dot-blink bg-ph"></span>
+                    <span class="status-text">● READY</span>
+                </div>
+                <div class="empty-state-details mt-16">
+                    <div class="detail-row">
+                        <span class="detail-label">Farm Location:</span>
+                        <strong class="detail-val">Latitude: 12.9716, Longitude: 79.1596</strong>
+                    </div>
+                    <div class="detail-row mt-6">
+                        <span class="detail-label">Expected Surplus:</span>
+                        <strong class="detail-val" id="emptyStateSurplusText">Waiting for Agent 3...</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-        <span id="socketInfo">
-            WebSocket: Connecting...
-        </span>
+        <!-- Main Dashboard Details (Visible after allocation) -->
+        <div class="agent4-dashboard-content hidden" id="agent4Dashboard">
+            
+            <!-- Decision Pipeline & Metrics Row -->
+            <div class="agent4-row mt-16">
+                <!-- Decision Pipeline checklist -->
+                <div class="glass-card pipeline-checklist-card">
+                    <h3>⚙️ Decision Pipeline</h3>
+                    <div class="pipeline-steps-list" id="pipelineStepsList">
+                        <div class="pipeline-step-item" id="stepSurplus">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">1. SURPLUS DETECTED</span>
+                                <span class="step-desc" id="pipelineSurplusVal">Awaiting value</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepDiscovery">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">2. FINDING STORAGE</span>
+                                <span class="step-desc">Scanning nearby storage candidate hubs</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepCapCheck">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">3. CAPACITY CHECK</span>
+                                <span class="step-desc">Checking active warehouses available spaces</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepBooked">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">4. STORAGE BOOKED</span>
+                                <span class="step-desc">Reserving warehouse capacities in memory</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepMarket">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">5. MARKET ALLOCATION</span>
+                                <span class="step-desc">Allocating leftover surplus to demand cities</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepTransport">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">6. TRANSPORT PLANNED</span>
+                                <span class="step-desc">Assigning available trucks & cost calculations</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-step-item" id="stepComplete">
+                            <div class="step-status-dot pending"></div>
+                            <div class="step-info">
+                                <span class="step-title">7. ACTION COMPLETE</span>
+                                <span class="step-desc">Logistics execution roadmap finalized</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
+                <!-- Metrics Grid -->
+                <div class="metrics-container">
+                    <div class="glass-card metric-premium-card">
+                        <span class="metric-label">ORIGINAL SURPLUS</span>
+                        <strong id="valOriginalSurplus">— kg</strong>
+                    </div>
+                    <div class="glass-card metric-premium-card border-soil">
+                        <span class="metric-label">WAREHOUSE ALLOCATION</span>
+                        <strong id="valWarehouseAlloc" class="text-soil">— kg</strong>
+                    </div>
+                    <div class="glass-card metric-premium-card border-humidity">
+                        <span class="metric-label">MARKET ALLOCATION</span>
+                        <strong id="valMarketAlloc" class="text-humidity">— kg</strong>
+                    </div>
+                    <div class="glass-card metric-premium-card border-temp">
+                        <span class="metric-label">UNALLOCATED</span>
+                        <strong id="valUnallocated" class="text-temp">— kg</strong>
+                    </div>
+                    <div class="glass-card metric-premium-card border-light">
+                        <span class="metric-label">TRANSPORT COST</span>
+                        <strong id="valTransportCost" class="text-light">—</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logistics Routing Map -->
+            <div class="glass-card map-card mt-16">
+                <div class="card-header border-bottom">
+                    <h3>🗺️ Logistics Optimization Map</h3>
+                </div>
+                <div class="map-view-wrapper">
+                    <div id="leafletMap" class="map-view"></div>
+                    <div class="leaflet-map-legend">
+                        <div class="legend-item"><span class="legend-dot farm-dot"></span> 🌾 Farm</div>
+                        <div class="legend-item"><span class="legend-dot warehouse-dot"></span> 🏢 Booked Warehouse</div>
+                        <div class="legend-item"><span class="legend-dot market-dot"></span> 🏪 Market</div>
+                        <div class="legend-item"><span class="legend-line route-line"></span> ━━ Transport Route</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warehouse Inventory grid -->
+            <div class="glass-card mt-16">
+                <div class="card-header border-bottom">
+                    <h3>🏢 Warehouse Inventory Capacity Status</h3>
+                    <p class="section-desc">Dynamic stock levels updated automatically on booking.</p>
+                </div>
+                <div class="agent4-grid mt-16" id="warehouseInventoryGrid">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <!-- Market allocations -->
+            <div class="glass-card mt-16">
+                <div class="card-header border-bottom">
+                    <h3>🏪 Market Supply Shipments</h3>
+                    <p class="section-desc">Allocations to nearby markets for leftover demand.</p>
+                </div>
+                <div class="agent4-grid mt-16" id="marketPlanGrid">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <!-- Transport schedule -->
+            <div class="glass-card mt-16">
+                <div class="card-header border-bottom">
+                    <h3>🚚 Transport & Freight Schedule</h3>
+                    <p class="section-desc">Assigned transport trucks and trips count calculations.</p>
+                </div>
+                <div class="agent4-grid mt-16" id="transportPlanGrid">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <!-- Final action summary card -->
+            <div class="glass-card final-action-summary-card mt-16" id="finalActionCard">
+                <!-- Populated dynamically -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= GOVERNMENT RELIEF ASSISTANT ================= -->
+    <section class="relief-assistant-container" id="reliefSection">
+        <div class="glass-card relief-card">
+            
+            <div class="relief-header border-bottom">
+                <div class="header-main">
+                    <span class="relief-icon">🏛️</span>
+                    <div>
+                        <h2>GOVERNMENT RELIEF ASSISTANT</h2>
+                        <p class="section-desc">Find relevant government support and relief schemes for your farm.</p>
+                    </div>
+                </div>
+                
+                <!-- Language Toggle -->
+                <div class="lang-toggle-group">
+                    <button class="btn btn-lang active" data-lang="English" onclick="setReliefLanguage('English')">English</button>
+                    <button class="btn btn-lang" data-lang="Tamil" onclick="setReliefLanguage('Tamil')">தமிழ்</button>
+                    <button class="btn btn-lang" data-lang="Tanglish" onclick="setReliefLanguage('Tanglish')">Tanglish</button>
+                </div>
+            </div>
+
+            <!-- Chat Area Scroll Container -->
+            <div class="relief-chat-area" id="reliefChatArea">
+                <div class="chat-message bot-message">
+                    <div class="message-sender">🤖 GreenNova Assistant</div>
+                    <div class="message-bubble">
+                        Hello! I can help you identify and understand potentially relevant government agriculture schemes and disaster-relief support. 
+                        Describe your situation (e.g. crop type, location, and issue) to check for matches.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demo prompt buttons -->
+            <div class="relief-demo-prompts">
+                <span class="demo-label">Demo Prompts:</span>
+                <button class="btn btn-demo-prompt" onclick="useDemoPrompt('My tomato crop was damaged due to heavy rain in Vellore.')">
+                    🍅 Rain Damage (Vellore)
+                </button>
+                <button class="btn btn-demo-prompt" onclick="useDemoPrompt('I am a farmer from Thanjavur growing rice and facing drought.')">
+                    🌾 Rice Drought (Thanjavur)
+                </button>
+                <button class="btn btn-demo-prompt" onclick="useDemoPrompt('My crop was affected by pests. What government support can I get?')">
+                    🐛 Pest Attack
+                </button>
+            </div>
+
+            <!-- Action Chips Group -->
+            <div class="relief-action-chips">
+                <button class="btn btn-action-chip" onclick="insertPromptKeyword('Flood Damage')">🌧️ Flood Damage</button>
+                <button class="btn btn-action-chip" onclick="insertPromptKeyword('Drought')">☀️ Drought</button>
+                <button class="btn btn-action-chip" onclick="insertPromptKeyword('Pest / Disease')">🐛 Pest / Disease</button>
+                <button class="btn btn-action-chip" onclick="insertPromptKeyword('Crop Loss')">🌾 Crop Loss</button>
+                <button class="btn btn-action-chip" onclick="insertPromptKeyword('Financial Support')">💰 Financial Support</button>
+            </div>
+
+            <!-- Chat Input Area -->
+            <div class="relief-input-wrapper">
+                <textarea id="reliefMessageInput" rows="2" placeholder="Describe your crop problem (e.g., 'Tomato crop damaged by flood in Vellore')..."></textarea>
+                <button class="btn btn-primary btn-send-relief" id="btnSendRelief" onclick="sendReliefMessage()">
+                    ➤ Ask Assistant
+                </button>
+            </div>
+            
+            <div class="relief-disclaimer">
+                ⚠️ Final eligibility and assistance are subject to official assessment and verification by the relevant government authority.
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>AgriLoop AI • Precision Multi-Agent Agricultural Twin Demo • Hackathon Build</p>
+        <span id="socketInfo">WebSocket Status: Connecting...</span>
     </footer>
 
+    </div> <!-- Close dashboardContainer -->
+
+    <!-- Profile & Farm Details Modal -->
+    <div id="infoModal" class="modal-overlay hidden" onclick="if(event.target === this) closeInfoModal();">
+        <div class="glass-card modal-card">
+            <div class="modal-header border-bottom">
+                <h3 id="modalTitle">Profile Details</h3>
+                <button class="modal-close" onclick="closeInfoModal()">×</button>
+            </div>
+            <div class="modal-body" id="modalBodyContent">
+                <!-- Content injected dynamically -->
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
-
 </body>
 </html>

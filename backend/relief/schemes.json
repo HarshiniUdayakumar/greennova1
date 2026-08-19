@@ -1,0 +1,612 @@
+[
+    {
+        "scheme_id": "SC001",
+        "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+        "level": "Central",
+        "category": "Crop Insurance",
+        "target_beneficiaries": ["All Farmers", "Tenant Farmers", "Sharecroppers"],
+        "crop_types": ["Rice", "Tomato", "Cotton", "Sugarcane", "Groundnut", "Maize", "All"],
+        "conditions": ["Flood", "Drought", "Crop Loss", "Pest", "Disease", "Cyclone", "Heavy Rain", "Excess rainfall", "All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers who have sown notified crops in notified areas during the designated crop season.",
+            "Must have crop land records or tenancy agreement details."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Adangal/Chitta",
+            "Sowing Certificate issued by VAO",
+            "Bank Passbook photocopy"
+        ],
+        "assistance": "Financial compensation for estimated crop yield loss. Premium contribution is capped at 1.5% to 2% of sum insured for food and oilseed crops, and 5% for horticultural/commercial crops.",
+        "application_method": "Apply online through the National Crop Insurance Portal, at primary agricultural credit societies, local banks, or Common Service Centres (CSCs).",
+        "description": "Comprehensive yield-based crop insurance scheme covering farmers from sowing to post-harvest losses against non-preventable natural risks.",
+        "official_source": "https://pmfby.gov.in/"
+    },
+    {
+        "scheme_id": "SC002",
+        "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+        "level": "Central",
+        "category": "Financial Support",
+        "target_beneficiaries": ["Landholding Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmer families with cultivable landholdings in their names.",
+            "Excludes institutional landholders and professional income tax payers."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta Documents",
+            "Bank Account details"
+        ],
+        "assistance": "Direct income support of ₹ 6,000 per year, paid in three equal installments of ₹ 2,000 directly into the bank accounts of beneficiaries.",
+        "application_method": "Self-register on PM-Kisan portal under Farmer Corner, or submit application via local Revenue Officials / Common Service Centres (CSCs).",
+        "description": "Direct financial assistance scheme helping small and marginal farmers procure agricultural inputs and meet domestic needs.",
+        "official_source": "https://pmkisan.gov.in/"
+    },
+    {
+        "scheme_id": "SC003",
+        "scheme_name": "Tamil Nadu State Disaster Response Fund (SDRF) Crop Damage Relief",
+        "level": "Tamil Nadu",
+        "category": "Disaster Relief",
+        "target_beneficiaries": ["Small Farmers", "Marginal Farmers", "Tenant Farmers"],
+        "crop_types": ["Rice", "Tomato", "Banana", "Sugarcane", "Cotton", "All"],
+        "conditions": ["Flood", "Drought", "Crop Loss", "Cyclone", "Heavy Rain", "Excess rainfall"],
+        "states": ["Tamil Nadu"],
+        "districts": ["All"],
+        "eligibility": [
+            "Crop damage must be 33% and above due to notified natural calamities (flood, drought, cyclone).",
+            "Farm land must lie within the officially notified disaster-affected region."
+        ],
+        "documents": [
+            "Land Adangal record certified by VAO",
+            "Crop damage survey report reference",
+            "Bank Passbook copy",
+            "Aadhaar Card copy"
+        ],
+        "assistance": "Relief assistance is subject to official damage assessment and applicable State disaster relief norms.",
+        "application_method": "Submit crop loss details to local Village Administrative Officer (VAO) or Block Agricultural Officer for joint field verification.",
+        "description": "Immediate state relief input subsidy designed to support farmers during massive crop failure caused by cyclones, intense floods, or severe droughts.",
+        "official_source": "https://www.tn.gov.in/department/1"
+    },
+    {
+        "scheme_id": "SC004",
+        "scheme_name": "Unified Package Insurance Scheme (UPIS)",
+        "level": "Central",
+        "category": "Crop Insurance",
+        "target_beneficiaries": ["All Farmers", "Loanee Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["Crop Loss", "Drought", "Flood", "Pest", "Disease", "Cyclone"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Available to all farmers enrolling in the crop insurance scheme.",
+            "Provides package options covering crop insurance alongside personal assets like house and tractor."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land cultivation certificate",
+            "Bank Account details",
+            "Personal asset ownership records"
+        ],
+        "assistance": "Provides multi-hazard insurance protection covering crop yields, personal accident, house insurance, and tractor insurance in a single premium package.",
+        "application_method": "Apply at local cooperative banks or commercial banks while applying for crop insurance.",
+        "description": "Unified package insurance aiming to provide comprehensive financial security to farmer families against crop failure and personal asset losses.",
+        "official_source": "https://pmfby.gov.in/"
+    },
+    {
+        "scheme_id": "SC005",
+        "scheme_name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) - Micro Irrigation",
+        "level": "Central",
+        "category": "Irrigation",
+        "target_beneficiaries": ["All Farmers", "Small and Marginal Farmers"],
+        "crop_types": ["Tomato", "Sugarcane", "Coconut", "Banana", "All"],
+        "conditions": ["Drought", "Water shortage"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers having cultivable land with a functional irrigation water source.",
+            "Special preference given to small, marginal, and female farmers."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Chitta/Patta document",
+            "Soil & Water test report",
+            "Field sketch map"
+        ],
+        "assistance": "Subsidy on micro-irrigation system installation. In Tamil Nadu, up to 100% subsidy is provided for small/marginal farmers, and 75% for other farmers.",
+        "application_method": "Apply through the Tamil Nadu Micro Irrigation Portal (MIPND) or block agricultural office.",
+        "description": "Promotes water-use efficiency through drip and sprinkler irrigation under the motto 'More Crop Per Drop'.",
+        "official_source": "https://pmksy.gov.in/"
+    },
+    {
+        "scheme_id": "SC006",
+        "scheme_name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+        "level": "Central",
+        "category": "Farm Mechanization",
+        "target_beneficiaries": ["All Farmers", "Self Help Groups", "FPOs"],
+        "crop_types": ["Rice", "Sugarcane", "All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Individual farmers, custom hiring centers, or farm cooperative groups.",
+            "Must possess land records or registered tractor/mechanization intent."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta copy",
+            "Category certificate (for SC/ST subsidies)",
+            "Bank Details"
+        ],
+        "assistance": "Provides 40% to 50% subsidy on procurement of agricultural machinery (tractors, power tillers, rotavators, harvesters).",
+        "application_method": "Apply online through the centralized SMAM portal or Tamil Nadu Agricultural Engineering Department.",
+        "description": "Promotes agricultural mechanization to overcome labor shortages, increase operation timelines, and lower tillage costs.",
+        "official_source": "https://agrimachinery.nic.in/"
+    },
+    {
+        "scheme_id": "SC007",
+        "scheme_name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+        "level": "Central",
+        "category": "Soil Support",
+        "target_beneficiaries": ["Individual Farmers", "Cluster Farmers"],
+        "crop_types": ["Rice", "Tomato", "All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers willing to form a cluster of 50 or more farmers having 50 acres of land.",
+            "Willingness to adopt organic agriculture practices."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Consent letter to join cluster",
+            "Land Patta document copy"
+        ],
+        "assistance": "Financial assistance of ₹ 50,000 per hectare for 3 years, of which ₹ 31,000 is given directly for organic inputs (seeds, bio-fertilizers).",
+        "application_method": "Form or join a local organic cluster and register through the district department of agriculture.",
+        "description": "Supports organic farming clusters to improve soil health, organic carbon content, and create premium export marketing opportunities.",
+        "official_source": "https://dbtagriculture.gov.in/"
+    },
+    {
+        "scheme_id": "SC008",
+        "scheme_name": "Soil Health Card Scheme",
+        "level": "Central",
+        "category": "Soil Support",
+        "target_beneficiaries": ["All Landholding Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Open to all farmers with agricultural holdings.",
+            "Soil samples are collected periodically for chemical and health testing."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Survey Number / Patta"
+        ],
+        "assistance": "Free soil test analysis. Soil Health Card detailing status of 12 macro/micro soil nutrients, along with recommended fertilizer dosages.",
+        "application_method": "Contact the local block Agricultural Extension Centre (AEC) or Mobile Soil Testing Laboratory.",
+        "description": "Helps farmers optimize fertilizer use, balance soil health, and reduce production costs based on exact nutrient deficiencies.",
+        "official_source": "https://soilhealth.dac.gov.in/"
+    },
+    {
+        "scheme_id": "SC009",
+        "scheme_name": "National Food Security Mission (NFSM) - Seed Distribution",
+        "level": "Central",
+        "category": "Seeds",
+        "target_beneficiaries": ["Small and Marginal Farmers"],
+        "crop_types": ["Rice", "Maize", "Pulses"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers growing foodgrains in notified NFSM districts.",
+            "Preference given to members of agricultural cooperative societies."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Adangal copy",
+            "Cooperative society membership ID"
+        ],
+        "assistance": "Subsidized high-yielding variety (HYV) seeds and bio-fertilizers distributed through government extension outlets.",
+        "application_method": "Visit the block-level Agricultural Extension Centre (AEC) to purchase seeds at subsidized rates.",
+        "description": "Increases production and yield stability of staple food crops through distribution of high-quality certified seeds.",
+        "official_source": "https://www.nfsm.gov.in/"
+    },
+    {
+        "scheme_id": "SC010",
+        "scheme_name": "Mission for Integrated Development of Horticulture (MIDH)",
+        "level": "Central",
+        "category": "Horticulture",
+        "target_beneficiaries": ["Horticultural Farmers"],
+        "crop_types": ["Tomato", "Banana", "Coconut", "Mango", "Vegetables"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers taking up new orchard cultivation, nursery development, or greenhouse crops.",
+            "Must possess suitable land and irrigation support."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Chitta copy",
+            "Field layout diagram",
+            "Bank details"
+        ],
+        "assistance": "Financial subsidy for planting materials, inputs, shade nets, and polyhouses up to 40-50% of the cost norms.",
+        "application_method": "Register and apply through the Tamil Nadu Horticulture Department (Hortinet portal).",
+        "description": "Supports holistic growth of the horticulture sector covering fruits, vegetables, flowers, and spices.",
+        "official_source": "https://midh.gov.in/"
+    },
+    {
+        "scheme_id": "SC011",
+        "scheme_name": "Tamil Nadu Cooperative Crop Loan Scheme",
+        "level": "Tamil Nadu",
+        "category": "Financial Support",
+        "target_beneficiaries": ["All Farmers", "Tenant Farmers"],
+        "crop_types": ["Rice", "Tomato", "Sugarcane", "Cotton", "All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu"],
+        "districts": ["All"],
+        "eligibility": [
+            "Membership in local Primary Agricultural Cooperative Credit Society (PACCS).",
+            "Clear cultivation records on owned or leased land."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta & Chitta",
+            "VAO Sowing Certificate / Adangal",
+            "Cooperative bank account passbook"
+        ],
+        "assistance": "Interest-free short-term crop loans if repaid promptly on or before the due date. Standard interest subvention provided.",
+        "application_method": "Apply at the local Primary Agricultural Cooperative Credit Society (PACCS) in your village.",
+        "description": "Provides short-term credit to farmers to buy seeds, fertilizers, and meet initial farm cultivation expenses.",
+        "official_source": "https://www.tncoop.gov.in/"
+    },
+    {
+        "scheme_id": "SC012",
+        "scheme_name": "Tamil Nadu Agricultural Marketing Board Pledge Loan Scheme",
+        "level": "Tamil Nadu",
+        "category": "Agricultural Marketing",
+        "target_beneficiaries": ["All Farmers"],
+        "crop_types": ["Rice", "Cotton", "Groundnut", "Maize"],
+        "conditions": ["Crop Loss", "All"],
+        "states": ["Tamil Nadu"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers who store their harvested agricultural produce in regulated market committee godowns.",
+            "Produce must be free of moisture and insect contamination."
+        ],
+        "documents": [
+            "Godown storage receipt/ticket",
+            "Aadhaar Card",
+            "Bank passbook details",
+            "Land ownership Adangal copy"
+        ],
+        "assistance": "Pledge loan up to 75% of the value of stored agricultural produce, subject to maximum loan limits set by the state.",
+        "application_method": "Store produce in a Regulated Market godown and submit a request to the Regulated Market Superintendent.",
+        "description": "Helps farmers avoid distress sales immediately after harvest by offering low-interest pledge loans while storing produce.",
+        "official_source": "https://www.tnsamb.gov.in/"
+    },
+    {
+        "scheme_id": "SC013",
+        "scheme_name": "PM-KUSUM Solar Pump Scheme",
+        "level": "Central",
+        "category": "Irrigation",
+        "target_beneficiaries": ["Individual Farmers", "Water User Associations", "FPOs"],
+        "crop_types": ["All"],
+        "conditions": ["Water shortage", "Drought"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers who have dry lands or lack reliable electricity connection for irrigation.",
+            "Must have a valid open-well or bore-well source."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta copy",
+            "Well/Borewell certificate",
+            "No Objection Certificate from electricity board"
+        ],
+        "assistance": "Subsidies on standalone solar water pumps. Central and State government provide 60% subsidy combined; farmer pays 40%.",
+        "application_method": "Apply online through the Tamil Nadu Energy Development Agency (TEDA) or Agriculture Department.",
+        "description": "Ensures energy security for farmers by installing solar-powered irrigation pumps, reducing dependence on diesel generator sets.",
+        "official_source": "https://mnre.gov.in/pm-kusum"
+    },
+    {
+        "scheme_id": "SC014",
+        "scheme_name": "National Mission on Edible Oils - Oil Palm (NMEO-OP)",
+        "level": "Central",
+        "category": "Seeds",
+        "target_beneficiaries": ["Farmers undertaking Oil Palm cultivation"],
+        "crop_types": ["Oil Palm"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers in areas notified as suitable for oil palm expansion by state department.",
+            "Access to perennial water source required."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta / Registration documents",
+            "Irrigation capability certificate"
+        ],
+        "assistance": "Financial assistance for oil palm planting materials, maintenance, and intercropping support for up to 4 years.",
+        "application_method": "Register through block agricultural extension center or tie-up with processing company partners.",
+        "description": "Aims to increase edible oil production, achieve self-reliance, and improve palm cultivation infrastructure.",
+        "official_source": "https://www.oilpalm.dac.gov.in/"
+    },
+    {
+        "scheme_id": "SC015",
+        "scheme_name": "Integrated Scheme for Agricultural Marketing (ISAM)",
+        "level": "Central",
+        "category": "Agricultural Marketing",
+        "target_beneficiaries": ["FPOs", "Registered Agricultural Cooperatives", "Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Self-help groups, FPOs, or individual farmers seeking to build agricultural infrastructure (silos, pack houses).",
+            "Must have clear ownership/lease of construction site."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land deed / Lease agreement",
+            "Detailed Project Report (DPR) for warehouses"
+        ],
+        "assistance": "Capital investment credit-linked back-ended subsidy ranging from 25% to 33.3% depending on category and area.",
+        "application_method": "Apply through NABARD or partner nationalized banks along with a project proposal.",
+        "description": "Aims to build marketing infrastructure, storage godowns, cold chains, and promote electronic trading (e-NAM).",
+        "official_source": "https://www.agmarknet.gov.in/"
+    },
+    {
+        "scheme_id": "SC016",
+        "scheme_name": "Coconut Development Board Integrated Farming Scheme",
+        "level": "Central",
+        "category": "Horticulture",
+        "target_beneficiaries": ["Coconut Farmers"],
+        "crop_types": ["Coconut"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers possessing coconut groves with at least 0.5 acres.",
+            "Groves must be maintained with intercropping or dairy/poultry integration."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Chitta copy showing coconut cultivation",
+            "Bank Passbook copy"
+        ],
+        "assistance": "Financial assistance of ₹ 17,500 per hectare for integrated farming practices in coconut gardens.",
+        "application_method": "Apply directly to the Coconut Development Board regional office or via block horticulture officer.",
+        "description": "Encourages coconut growers to maximize farm income per unit area through multi-species intercropping and livestock integration.",
+        "official_source": "https://www.coconutboard.in/"
+    },
+    {
+        "scheme_id": "SC017",
+        "scheme_name": "Rainfed Area Development (RAD)",
+        "level": "Central",
+        "category": "Input Support",
+        "target_beneficiaries": ["Rainfed Farmers", "Small and Marginal Farmers"],
+        "crop_types": ["Maize", "Groundnut", "Pulses", "All"],
+        "conditions": ["Drought", "Water shortage"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers in dryland or rainfed blocks.",
+            "Willingness to adopt integrated farming systems (livestock + dryland cropping)."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Patta copy",
+            "Rainfed dryland declaration certified by VAO"
+        ],
+        "assistance": "Subsidy support for setting up farming systems, crop inputs, and farm ponds up to 50% of cost norms.",
+        "application_method": "Register through block agricultural development officer.",
+        "description": "Focuses on integrated farming systems in rainfed areas to mitigate drought risks and ensure round-the-year livelihood support.",
+        "official_source": "https://dbtagriculture.gov.in/"
+    },
+    {
+        "scheme_id": "SC018",
+        "scheme_name": "Crop Diversification Programme (CDP)",
+        "level": "Central",
+        "category": "Input Support",
+        "target_beneficiaries": ["Paddy Farmers transitioning to alternate crops"],
+        "crop_types": ["Tomato", "Maize", "Pulses", "Millets"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers traditionally cultivating high water-consuming paddy crop.",
+            "Agreeing to shift area to less water-consuming crops like pulses/millets."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Paddy historical adangal records",
+            "Alternative crop sowing declaration"
+        ],
+        "assistance": "Financial assistance of ₹ 10,000 per hectare for crop diversification demonstrations and input assistance.",
+        "application_method": "Apply at the local block Agricultural Extension Centre (AEC).",
+        "description": "Encourages farmers to shift from paddy and wheat to alternative high-value, low water-intensive crops.",
+        "official_source": "https://www.nfsm.gov.in/"
+    },
+    {
+        "scheme_id": "SC019",
+        "scheme_name": "PM Kisan Maandhan Yojana (PM-KMY)",
+        "level": "Central",
+        "category": "Farmer Welfare",
+        "target_beneficiaries": ["Small and Marginal Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers aged between 18 to 40 years.",
+            "Possessing cultivable land up to 2 hectares.",
+            "Monthly contribution ranges from ₹ 55 to ₹ 200 based on age of entry."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Bank passbook",
+            "Land cultivation certificate"
+        ],
+        "assistance": "Assured pension of ₹ 3,000 per month upon attaining the age of 60 years.",
+        "application_method": "Enroll through Common Service Centres (CSCs) or self-register on PM-KMY website.",
+        "description": "A voluntary and contribution-based pension scheme providing social security to old-age small and marginal farmers.",
+        "official_source": "https://maandhan.in/"
+    },
+    {
+        "scheme_id": "SC020",
+        "scheme_name": "Agri-Clinics and Agri-Business Centres (ACABC) Scheme",
+        "level": "Central",
+        "category": "Farmer Welfare",
+        "target_beneficiaries": ["Agricultural Graduates", "Diploma Holders"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Unemployed agriculture graduates/diploma holders aged 18 to 60 years.",
+            "Intent to establish a local agri-business center to service local farmers."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Degree/Diploma certificate in agriculture",
+            "Project business plan"
+        ],
+        "assistance": "Free entrepreneurship training. Credit-linked capital subsidy up to 36% (44% for women, SC/ST) on project cost.",
+        "application_method": "Apply online to MANAGE Hyderabad or through recognized local training institutes.",
+        "description": "Promotes entrepreneurship by helping qualified graduates set up custom extension shops providing services/inputs to village farmers.",
+        "official_source": "https://www.agriclinics.net/"
+    },
+    {
+        "scheme_id": "SC021",
+        "scheme_name": "National Mission for Sustainable Agriculture (NMSA)",
+        "level": "Central",
+        "category": "Soil Support",
+        "target_beneficiaries": ["All Farmers"],
+        "crop_types": ["All"],
+        "conditions": ["Climate stress", "All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers intending to implement organic composting, vermicomposting, or green manuring.",
+            "Must have active crop land."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Adangal copy showing location",
+            "Bank details"
+        ],
+        "assistance": "Financial assistance for setting up vermicompost units, bio-fertilizer usage, and soil health treatment.",
+        "application_method": "Contact the local Village Administrative Officer or Block Agriculture Extension Officer.",
+        "description": "Aims to make agriculture more productive, sustainable, and climate-resilient through optimized nutrient management.",
+        "official_source": "https://nmsa.dac.gov.in/"
+    },
+    {
+        "scheme_id": "SC022",
+        "scheme_name": "Tamil Nadu State Collective Farming Scheme",
+        "level": "Tamil Nadu",
+        "category": "Farmer Welfare",
+        "target_beneficiaries": ["Small and Marginal Farmers in groups"],
+        "crop_types": ["All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers must form a Farmer Producer Group (FPG) consisting of 80 to 100 farmers.",
+            "Group must register with the State Agriculture Department."
+        ],
+        "documents": [
+            "FPG Registration Certificate",
+            "Aadhaar cards of member farmers",
+            "Combined Land records statement"
+        ],
+        "assistance": "Corpus fund of ₹ 5 Lakhs per Farmer Producer Group for purchasing machinery, seeds, and setting up custom hiring centers.",
+        "application_method": "Submit group enrollment request to the Block Agricultural Officer.",
+        "description": "Promotes collective farming practices and pooled machinery use to increase bargaining power of smallholders.",
+        "official_source": "https://www.tn.gov.in/department/1"
+    },
+    {
+        "scheme_id": "SC023",
+        "scheme_name": "Sub-Mission on Seed and Planting Material (SMSP)",
+        "level": "Central",
+        "category": "Seeds",
+        "target_beneficiaries": ["All Farmers"],
+        "crop_types": ["Rice", "Tomato", "Maize", "Cotton", "All"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Farmers seeking seed replacement for notify crops.",
+            "Available through authorized state cooperative outlets."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Chitta details",
+            "Seed purchase invoice"
+        ],
+        "assistance": "Distribution of certified crop seeds at subsidized prices, covering up to 50% of seed cost.",
+        "application_method": "Purchase seeds from government-authorized depots or Agricultural Extension Centers (AEC).",
+        "description": "Aims to increase the Seed Replacement Rate (SRR) of notify crops through supply chain enhancements.",
+        "official_source": "https://dbtagriculture.gov.in/"
+    },
+    {
+        "scheme_id": "SC024",
+        "scheme_name": "National Horticulture Board Commercial Development Scheme",
+        "level": "Central",
+        "category": "Horticulture",
+        "target_beneficiaries": ["Horticulture growers", "FPOs", "Agri-entrepreneurs"],
+        "crop_types": ["Tomato", "Mango", "Banana", "Vegetables", "Flowers"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu", "All"],
+        "districts": ["All"],
+        "eligibility": [
+            "Commercial scale horticultural plantation or cold chain logistics setup.",
+            "Access to commercial bank credit with project feasibility report."
+        ],
+        "documents": [
+            "Detailed Project Report (DPR)",
+            "Bank In-principle Loan approval",
+            "Land Ownership/Lease papers"
+        ],
+        "assistance": "Back-ended capital subsidy up to 20% of project cost for commercial horticulture development, subject to maximum limits.",
+        "application_method": "Submit project proposal online through the National Horticulture Board (NHB) portal.",
+        "description": "Promotes scale plantation of high-value horticultural crops and establishes efficient post-harvest cold storage chains.",
+        "official_source": "http://nhb.gov.in/"
+    },
+    {
+        "scheme_id": "SC025",
+        "scheme_name": "Tamil Nadu Sugarcane Development Input Support Scheme",
+        "level": "Tamil Nadu",
+        "category": "Input Support",
+        "target_beneficiaries": ["Sugarcane Farmers"],
+        "crop_types": ["Sugarcane"],
+        "conditions": ["All"],
+        "states": ["Tamil Nadu"],
+        "districts": ["All"],
+        "eligibility": [
+            "Sugarcane farmers supplying to cooperative, public, or private sector sugar mills.",
+            "Must register supply agreement details."
+        ],
+        "documents": [
+            "Sugar mill registration receipt",
+            "Aadhaar Card",
+            "Land Chitta copy",
+            "Bank passbook details"
+        ],
+        "assistance": "Input subsidies for seed cane procurement and tissue-culture plantlets. Direct payment based on state cane supply norms.",
+        "application_method": "Register through sugar mill cane officers or local cooperative credit society.",
+        "description": "Supports sugarcane growers with quality seedlings, micro-nutrient mixtures, and biological control agents.",
+        "official_source": "https://www.tn.gov.in/department/1"
+    }
+]
