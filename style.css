@@ -1,0 +1,560 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #173d2b,
+            #07140e 45%,
+            #050907
+        );
+
+    color: #ffffff;
+
+    min-height: 100vh;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 28px 6%;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+}
+
+
+.header h1 {
+
+    font-size: 30px;
+
+    margin-bottom: 6px;
+}
+
+
+.header p {
+
+    color: #9db5a7;
+
+    font-size: 14px;
+}
+
+
+.connection {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 10px 16px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.06);
+
+    font-size: 13px;
+}
+
+
+#statusDot {
+
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: #f0ad4e;
+
+    box-shadow: 0 0 12px #f0ad4e;
+}
+
+
+/* ================= FARM INFO ================= */
+
+.farm-info {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+
+    padding: 30px 6% 10px;
+}
+
+
+.farm-card {
+
+    background: rgba(255,255,255,0.055);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 16px;
+
+    padding: 20px;
+
+    backdrop-filter: blur(12px);
+}
+
+
+.farm-card span {
+
+    display: block;
+
+    color: #8ea497;
+
+    font-size: 12px;
+
+    margin-bottom: 8px;
+}
+
+
+.farm-card strong {
+
+    font-size: 18px;
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+
+    padding: 30px 6%;
+}
+
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+
+.section-title h2 {
+
+    font-size: 22px;
+
+    margin-bottom: 5px;
+}
+
+
+.section-title p {
+
+    color: #8ea497;
+
+    font-size: 13px;
+}
+
+
+.live-badge {
+
+    background: rgba(34,197,94,0.12);
+
+    color: #4ade80;
+
+    border: 1px solid rgba(34,197,94,0.25);
+
+    padding: 8px 14px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+}
+
+
+/* ================= SENSOR GRID ================= */
+
+.sensor-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 45px;
+}
+
+
+.sensor-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 24px;
+
+    background: rgba(255,255,255,0.055);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 18px;
+
+    transition: 0.25s;
+}
+
+
+.sensor-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(74,222,128,0.35);
+
+    background:
+        rgba(255,255,255,0.08);
+}
+
+
+.sensor-icon {
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 15px;
+
+    font-size: 25px;
+
+    background: rgba(255,255,255,0.08);
+}
+
+
+.sensor-info span {
+
+    display: block;
+
+    color: #8ea497;
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+
+.sensor-info strong {
+
+    font-size: 24px;
+}
+
+
+/* ================= AGENT ================= */
+
+.agent-section {
+
+    margin-top: 20px;
+
+    padding: 28px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30,80,52,0.28),
+            rgba(255,255,255,0.035)
+        );
+
+    border: 1px solid rgba(74,222,128,0.14);
+}
+
+
+.risk-badge {
+
+    padding: 9px 18px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    background: rgba(255,255,255,0.08);
+}
+
+
+.agent-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 14px;
+}
+
+
+.agent-card {
+
+    background: rgba(0,0,0,0.18);
+
+    border: 1px solid rgba(255,255,255,0.06);
+
+    border-radius: 14px;
+
+    padding: 20px;
+}
+
+
+.agent-card span {
+
+    display: block;
+
+    color: #8ea497;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+
+.agent-card strong {
+
+    font-size: 17px;
+}
+
+
+/* ================= WARNINGS ================= */
+
+.warnings {
+
+    margin-top: 22px;
+
+    padding: 20px;
+
+    background: rgba(0,0,0,0.18);
+
+    border-radius: 14px;
+}
+
+
+.warnings h3 {
+
+    margin-bottom: 14px;
+
+    font-size: 15px;
+}
+
+
+.warning-item {
+
+    padding: 10px 14px;
+
+    margin-bottom: 8px;
+
+    border-radius: 8px;
+
+    background: rgba(239,68,68,0.1);
+
+    border-left: 3px solid #ef4444;
+
+    color: #ffb4b4;
+
+    font-size: 13px;
+}
+
+
+.no-warning {
+
+    color: #78c893;
+
+    font-size: 13px;
+}
+
+
+/* ================= FLOW ================= */
+
+.flow-section {
+
+    margin-top: 45px;
+
+    padding: 28px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+
+.flow-section h2 {
+
+    margin-bottom: 25px;
+
+    font-size: 20px;
+}
+
+
+.flow {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+}
+
+
+.flow-node {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 18px;
+
+    min-width: 120px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.06);
+
+    font-size: 26px;
+}
+
+
+.flow-node span {
+
+    font-size: 11px;
+
+    color: #9db5a7;
+}
+
+
+.arrow {
+
+    color: #4ade80;
+
+    font-size: 25px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    padding: 25px 6%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #71877b;
+
+    font-size: 12px;
+
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+
+    .sensor-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .agent-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .farm-info {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .flow {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+    }
+
+    .farm-info {
+
+        grid-template-columns: 1fr;
+    }
+
+    .sensor-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .agent-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .flow {
+
+        flex-direction: column;
+    }
+
+    .arrow {
+
+        transform: rotate(90deg);
+    }
+
+    footer {
+
+        flex-direction: column;
+
+        gap: 8px;
+    }
+}

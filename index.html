@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriTwin AI | Smart Farm</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div>
+            <h1>🌱 AgriTwin AI</h1>
+            <p>Autonomous Precision Agriculture Digital Twin</p>
+        </div>
+
+        <div class="connection">
+            <span id="statusDot"></span>
+            <span id="connectionStatus">
+                Connecting...
+            </span>
+        </div>
+
+    </header>
+
+
+    <!-- ================= FARM INFO ================= -->
+
+    <section class="farm-info">
+
+        <div class="farm-card">
+            <span>Farm ID</span>
+            <strong id="farmId">--</strong>
+        </div>
+
+        <div class="farm-card">
+            <span>Crop</span>
+            <strong id="crop">--</strong>
+        </div>
+
+        <div class="farm-card">
+            <span>System</span>
+            <strong>ONLINE</strong>
+        </div>
+
+        <div class="farm-card">
+            <span>Last Update</span>
+            <strong id="lastUpdate">--</strong>
+        </div>
+
+    </section>
+
+
+    <!-- ================= SENSOR SECTION ================= -->
+
+    <main>
+
+        <div class="section-title">
+            <div>
+                <h2>Live Farm Telemetry</h2>
+                <p>Real-time IoT sensor data</p>
+            </div>
+
+            <div class="live-badge">
+                ● LIVE
+            </div>
+        </div>
+
+
+        <section class="sensor-grid">
+
+            <!-- Temperature -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon temperature">
+                    🌡️
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Temperature</span>
+
+                    <strong id="temperature">
+                        -- °C
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Humidity -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon humidity">
+                    💧
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Humidity</span>
+
+                    <strong id="humidity">
+                        -- %
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Soil Moisture -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon soil">
+                    🌱
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Soil Moisture</span>
+
+                    <strong id="soilMoisture">
+                        -- %
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Light -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon light">
+                    ☀️
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Light Level</span>
+
+                    <strong id="light">
+                        -- %
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- pH -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon ph">
+                    🧪
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Soil pH</span>
+
+                    <strong id="soilPh">
+                        --
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Pressure -->
+
+            <div class="sensor-card">
+
+                <div class="sensor-icon pressure">
+                    🌍
+                </div>
+
+                <div class="sensor-info">
+
+                    <span>Atmospheric Pressure</span>
+
+                    <strong id="pressure">
+                        -- hPa
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= AGENT SECTION ================= -->
+
+        <section class="agent-section">
+
+            <div class="section-title">
+
+                <div>
+                    <h2>🤖 Soil & Weather Agent</h2>
+                    <p>Autonomous environmental analysis</p>
+                </div>
+
+                <div id="riskBadge" class="risk-badge">
+                    WAITING
+                </div>
+
+            </div>
+
+
+            <div class="agent-grid">
+
+
+                <!-- Soil Status -->
+
+                <div class="agent-card">
+
+                    <span>Soil Status</span>
+
+                    <strong id="soilStatus">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <!-- Irrigation -->
+
+                <div class="agent-card">
+
+                    <span>Irrigation Need</span>
+
+                    <strong id="irrigationNeed">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <!-- Temperature Risk -->
+
+                <div class="agent-card">
+
+                    <span>Temperature Risk</span>
+
+                    <strong id="temperatureRisk">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <!-- pH Status -->
+
+                <div class="agent-card">
+
+                    <span>pH Status</span>
+
+                    <strong id="phStatus">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <!-- Overall Risk -->
+
+                <div class="agent-card">
+
+                    <span>Overall Risk</span>
+
+                    <strong id="overallRisk">
+                        --
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= WARNINGS ================= -->
+
+            <div class="warnings">
+
+                <h3>⚠️ Agent Warnings</h3>
+
+                <div id="warningsList">
+
+                    <p class="no-warning">
+                        Waiting for agent analysis...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SYSTEM FLOW ================= -->
+
+        <section class="flow-section">
+
+            <h2>🔄 Autonomous Data Flow</h2>
+
+            <div class="flow">
+
+                <div class="flow-node">
+                    🌱
+                    <span>IoT Sensors</span>
+                </div>
+
+                <div class="arrow">
+                    →
+                </div>
+
+                <div class="flow-node">
+                    📡
+                    <span>ESP32</span>
+                </div>
+
+                <div class="arrow">
+                    →
+                </div>
+
+                <div class="flow-node">
+                    ☁️
+                    <span>MQTT</span>
+                </div>
+
+                <div class="arrow">
+                    →
+                </div>
+
+                <div class="flow-node">
+                    🤖
+                    <span>AI Agent</span>
+                </div>
+
+                <div class="arrow">
+                    →
+                </div>
+
+                <div class="flow-node">
+                    🖥️
+                    <span>Dashboard</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            AgriTwin AI • Autonomous Agriculture Digital Twin
+        </p>
+
+        <span id="socketInfo">
+            WebSocket: Connecting...
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
